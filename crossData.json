@@ -3,73 +3,73 @@
     "ticker": "2454",
     "name": "聯發科",
     "etf_count": 8,
-    "max_weight": 9.22,
-    "total_capital": 1609.4,
-    "total_shares": 43147452,
+    "max_weight": 8.954,
+    "total_capital": 1561.8,
+    "total_shares": 44495726,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 6.1701,
-        "capital_yi": 224.1,
-        "shares": 6008043
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 7.15,
+        "capital_yi": 151.7,
+        "shares": 4321937
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.7384,
-        "capital_yi": 23.0,
-        "shares": 616622
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.27,
-        "capital_yi": 15.8,
-        "shares": 423592
+        "weight": 4.6048,
+        "capital_yi": 22.4,
+        "shares": 638177
       },
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 9.22,
-        "capital_yi": 31.1,
-        "shares": 833780
+        "weight": 8.954,
+        "capital_yi": 30.2,
+        "shares": 860399
       },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 7.41,
-        "capital_yi": 157.2,
-        "shares": 4214477
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 9.0845,
-        "capital_yi": 35.3,
-        "shares": 946381
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 6.0324,
+        "capital_yi": 219.1,
+        "shares": 6242165
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 6.16,
-        "capital_yi": 949.3,
-        "shares": 25450402
+        "weight": 6.02,
+        "capital_yi": 927.7,
+        "shares": 26430199
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 8.8729,
+        "capital_yi": 34.5,
+        "shares": 982906
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.07,
+        "capital_yi": 4.1,
+        "shares": 116809
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 3.64,
-        "capital_yi": 173.6,
-        "shares": 4654155
+        "weight": 3.61,
+        "capital_yi": 172.1,
+        "shares": 4903134
       }
     ]
   },
@@ -77,57 +77,41 @@
     "ticker": "3711",
     "name": "日月光投控",
     "etf_count": 8,
-    "max_weight": 6.0,
-    "total_capital": 683.5,
-    "total_shares": 128962264,
+    "max_weight": 5.91,
+    "total_capital": 671.1,
+    "total_shares": 135166163,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.967,
-        "capital_yi": 71.4,
-        "shares": 13471698
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 5.91,
+        "capital_yi": 125.4,
+        "shares": 25256798
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.0744,
+        "weight": 1.0667,
         "capital_yi": 5.2,
-        "shares": 981132
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.27,
-        "capital_yi": 15.8,
-        "shares": 2981132
+        "shares": 1047331
       },
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 5.008,
-        "capital_yi": 16.9,
-        "shares": 3188679
+        "weight": 4.969,
+        "capital_yi": 16.7,
+        "shares": 3363545
       },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 6.0,
-        "capital_yi": 127.3,
-        "shares": 24018868
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.5351,
-        "capital_yi": 9.9,
-        "shares": 1867925
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.9649,
+        "capital_yi": 71.4,
+        "shares": 14380665
       },
       {
         "etf_ticker": "0050",
@@ -135,15 +119,31 @@
         "color": "#4a9eff",
         "weight": 1.96,
         "capital_yi": 302.1,
-        "shares": 57000000
+        "shares": 60845921
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.5298,
+        "capital_yi": 9.8,
+        "shares": 1973817
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.07,
+        "capital_yi": 4.1,
+        "shares": 825780
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.83,
-        "capital_yi": 134.9,
-        "shares": 25452830
+        "weight": 2.86,
+        "capital_yi": 136.4,
+        "shares": 27472306
       }
     ]
   },
@@ -151,33 +151,25 @@
     "ticker": "6669",
     "name": "緯穎",
     "etf_count": 7,
-    "max_weight": 3.23,
-    "total_capital": 363.4,
-    "total_shares": 22363077.0,
+    "max_weight": 4.19,
+    "total_capital": 430.5,
+    "total_shares": 27864078.0,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.5717,
-        "capital_yi": 20.8,
-        "shares": 1280000
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 2.86,
+        "capital_yi": 60.7,
+        "shares": 3928803
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.9514,
-        "capital_yi": 9.5,
-        "shares": 584615
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 3.23,
-        "capital_yi": 189.1,
-        "shares": 11636923
+        "weight": 2.053,
+        "capital_yi": 10.0,
+        "shares": 647249
       },
       {
         "etf_ticker": "00991A",
@@ -188,12 +180,20 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 2.65,
-        "capital_yi": 56.2,
-        "shares": 3458462
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.6051,
+        "capital_yi": 22.0,
+        "shares": 1423948
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.6,
+        "capital_yi": 92.5,
+        "shares": 5987055
       },
       {
         "etf_ticker": "00982A",
@@ -204,12 +204,12 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.57,
-        "capital_yi": 87.8,
-        "shares": 5403077
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 4.19,
+        "capital_yi": 245.3,
+        "shares": 15877023
       }
     ]
   },
@@ -217,33 +217,17 @@
     "ticker": "3231",
     "name": "緯創",
     "etf_count": 7,
-    "max_weight": 3.5,
-    "total_capital": 434.9,
-    "total_shares": 293851352.0,
+    "max_weight": 3.57,
+    "total_capital": 440.9,
+    "total_shares": 307247387.0,
     "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.558,
-        "capital_yi": 20.3,
-        "shares": 13716216
-      },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 1.05,
+        "weight": 1.0438,
         "capital_yi": 5.1,
-        "shares": 3445946
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 3.5,
-        "capital_yi": 204.9,
-        "shares": 138445946
+        "shares": 3554007
       },
       {
         "etf_ticker": "00991A",
@@ -254,12 +238,12 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.9777,
-        "capital_yi": 7.7,
-        "shares": 5202703
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.558,
+        "capital_yi": 20.3,
+        "shares": 14146341
       },
       {
         "etf_ticker": "0050",
@@ -267,189 +251,31 @@
         "color": "#4a9eff",
         "weight": 0.56,
         "capital_yi": 86.3,
-        "shares": 58310811
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.32,
-        "capital_yi": 110.6,
-        "shares": 74729730
-      }
-    ]
-  },
-  {
-    "ticker": "2330",
-    "name": "台積電",
-    "etf_count": 6,
-    "max_weight": 60.1764,
-    "total_capital": 11970.1,
-    "total_shares": 558046621,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 60.1764,
-        "capital_yi": 2185.6,
-        "shares": 101892774
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 7.3747,
-        "capital_yi": 35.8,
-        "shares": 1668998
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 17.358,
-        "capital_yi": 58.5,
-        "shares": 2727273
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 18.39,
-        "capital_yi": 390.1,
-        "shares": 18186480
+        "shares": 60139373
       },
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 8.9858,
-        "capital_yi": 35.0,
-        "shares": 1631702
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 60.12,
-        "capital_yi": 9265.1,
-        "shares": 431939394
-      }
-    ]
-  },
-  {
-    "ticker": "2891",
-    "name": "中信金",
-    "etf_count": 6,
-    "max_weight": 8.12,
-    "total_capital": 919.6,
-    "total_shares": 1668965517,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.1661,
-        "capital_yi": 42.4,
-        "shares": 76950998
+        "weight": 1.9759,
+        "capital_yi": 7.7,
+        "shares": 5365854
       },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 3.31,
-        "capital_yi": 193.8,
-        "shares": 351724138
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.23,
-        "capital_yi": 4.9,
-        "shares": 8892922
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 2.4542,
-        "capital_yi": 112.5,
-        "shares": 204174229
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 1.16,
-        "capital_yi": 178.8,
-        "shares": 324500907
+        "weight": 3.57,
+        "capital_yi": 209.0,
+        "shares": 145644599
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 8.12,
-        "capital_yi": 387.2,
-        "shares": 702722323
-      }
-    ]
-  },
-  {
-    "ticker": "2383",
-    "name": "台光電",
-    "etf_count": 6,
-    "max_weight": 9.416,
-    "total_capital": 417.3,
-    "total_shares": 12309735,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.0724,
-        "capital_yi": 38.9,
-        "shares": 1147493
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 5.4645,
-        "capital_yi": 26.6,
-        "shares": 784661
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 9.416,
-        "capital_yi": 31.7,
-        "shares": 935103
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 6.75,
-        "capital_yi": 143.2,
-        "shares": 4224189
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 3.0836,
-        "capital_yi": 12.0,
-        "shares": 353982
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 1.07,
-        "capital_yi": 164.9,
-        "shares": 4864307
+        "weight": 2.36,
+        "capital_yi": 112.5,
+        "shares": 78397213
       }
     ]
   },
@@ -458,24 +284,16 @@
     "name": "廣達",
     "etf_count": 6,
     "max_weight": 11.8628,
-    "total_capital": 1507.8,
-    "total_shares": 526282723.0,
+    "total_capital": 1536.4,
+    "total_shares": 530708118.0,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.9717,
-        "capital_yi": 35.3,
-        "shares": 12321117
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 5.61,
-        "capital_yi": 328.5,
-        "shares": 114659686
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 11.8628,
+        "capital_yi": 543.9,
+        "shares": 187875648
       },
       {
         "etf_ticker": "00991A",
@@ -486,12 +304,12 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 11.8628,
-        "capital_yi": 543.9,
-        "shares": 189842932
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.97,
+        "capital_yi": 35.2,
+        "shares": 12158895
       },
       {
         "etf_ticker": "0050",
@@ -499,15 +317,23 @@
         "color": "#4a9eff",
         "weight": 0.97,
         "capital_yi": 149.5,
-        "shares": 52181501
+        "shares": 51640760
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 6.02,
+        "capital_yi": 352.5,
+        "shares": 121761658
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 9.45,
-        "capital_yi": 450.6,
-        "shares": 157277487
+        "weight": 9.55,
+        "capital_yi": 455.3,
+        "shares": 157271157
       }
     ]
   },
@@ -516,24 +342,16 @@
     "name": "台新新光金",
     "etf_count": 6,
     "max_weight": 8.3192,
-    "total_capital": 812.7,
-    "total_shares": 2596485623.0,
+    "total_capital": 812.9,
+    "total_shares": 2584737679.0,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.8801,
-        "capital_yi": 32.0,
-        "shares": 102236422
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.33,
-        "capital_yi": 136.4,
-        "shares": 435782748
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 8.3192,
+        "capital_yi": 381.4,
+        "shares": 1212718601
       },
       {
         "etf_ticker": "00991A",
@@ -544,12 +362,12 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 8.3192,
-        "capital_yi": 381.4,
-        "shares": 1218530351
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.8769,
+        "capital_yi": 31.8,
+        "shares": 101112878
       },
       {
         "etf_ticker": "0050",
@@ -557,131 +375,23 @@
         "color": "#4a9eff",
         "weight": 0.88,
         "capital_yi": 135.6,
-        "shares": 433226837
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.67,
-        "capital_yi": 127.3,
-        "shares": 406709265
-      }
-    ]
-  },
-  {
-    "ticker": "3017",
-    "name": "奇鋐",
-    "etf_count": 6,
-    "max_weight": 8.0,
-    "total_capital": 371.5,
-    "total_shares": 15842217,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.8082,
-        "capital_yi": 29.4,
-        "shares": 1253731
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 5.5831,
-        "capital_yi": 27.1,
-        "shares": 1155650
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 8.0,
-        "capital_yi": 27.0,
-        "shares": 1151386
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 7.2,
-        "capital_yi": 152.7,
-        "shares": 6511727
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.6883,
-        "capital_yi": 10.5,
-        "shares": 447761
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.81,
-        "capital_yi": 124.8,
-        "shares": 5321962
-      }
-    ]
-  },
-  {
-    "ticker": "2885",
-    "name": "元大金",
-    "etf_count": 6,
-    "max_weight": 2.68,
-    "total_capital": 435.1,
-    "total_shares": 738709677.0,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.7887,
-        "capital_yi": 28.6,
-        "shares": 48556876
+        "shares": 431160572
       },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 2.68,
-        "capital_yi": 156.9,
-        "shares": 266383701
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.001,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.0312,
-        "capital_yi": 0.1,
-        "shares": 169779
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.79,
-        "capital_yi": 121.7,
-        "shares": 206621392
+        "weight": 2.32,
+        "capital_yi": 135.8,
+        "shares": 431796502
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.68,
-        "capital_yi": 127.8,
-        "shares": 216977929
+        "weight": 2.69,
+        "capital_yi": 128.3,
+        "shares": 407949126
       }
     ]
   },
@@ -690,106 +400,346 @@
     "name": "華碩",
     "etf_count": 6,
     "max_weight": 6.1237,
-    "total_capital": 857.5,
-    "total_shares": 108544303,
+    "total_capital": 851.7,
+    "total_shares": 109052496,
     "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.6294,
-        "capital_yi": 22.9,
-        "shares": 2898734
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.4611,
-        "capital_yi": 2.2,
-        "shares": 278481
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 4.05,
-        "capital_yi": 237.1,
-        "shares": 30012658
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 6.1237,
         "capital_yi": 280.8,
-        "shares": 35544304
+        "shares": 35953905
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.4497,
+        "capital_yi": 2.2,
+        "shares": 281690
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.6176,
+        "capital_yi": 22.4,
+        "shares": 2868118
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.63,
-        "capital_yi": 97.1,
-        "shares": 12291139
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 4.56,
-        "capital_yi": 217.4,
-        "shares": 27518987
-      }
-    ]
-  },
-  {
-    "ticker": "2317",
-    "name": "鴻海",
-    "etf_count": 5,
-    "max_weight": 3.57,
-    "total_capital": 827.9,
-    "total_shares": 367139689.0,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 3.2005,
-        "capital_yi": 116.2,
-        "shares": 51529933
+        "weight": 0.62,
+        "capital_yi": 95.5,
+        "shares": 12227913
       },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 3.57,
-        "capital_yi": 209.0,
-        "shares": 92682927
+        "weight": 4.01,
+        "capital_yi": 234.8,
+        "shares": 30064020
       },
       {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.002,
-        "capital_yi": 0.0,
-        "shares": 0.0
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 4.53,
+        "capital_yi": 216.0,
+        "shares": 27656850
+      }
+    ]
+  },
+  {
+    "ticker": "2891",
+    "name": "中信金",
+    "etf_count": 6,
+    "max_weight": 8.21,
+    "total_capital": 918.2,
+    "total_shares": 1663405796,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 2.4542,
+        "capital_yi": 112.5,
+        "shares": 203804348
       },
       {
         "etf_ticker": "00981A",
         "etf_name": "主動統一台股增長",
         "color": "#34d399",
-        "weight": 0.45,
-        "capital_yi": 9.5,
-        "shares": 4212860
+        "weight": 0.22,
+        "capital_yi": 4.7,
+        "shares": 8514493
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.1632,
+        "capital_yi": 42.2,
+        "shares": 76449275
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 3.2,
-        "capital_yi": 493.2,
-        "shares": 218713969
+        "weight": 1.16,
+        "capital_yi": 178.8,
+        "shares": 323913043
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 3.22,
+        "capital_yi": 188.5,
+        "shares": 341485507
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 8.21,
+        "capital_yi": 391.5,
+        "shares": 709239130
+      }
+    ]
+  },
+  {
+    "ticker": "2330",
+    "name": "台積電",
+    "etf_count": 6,
+    "max_weight": 60.3146,
+    "total_capital": 11992.2,
+    "total_shares": 580736077,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 18.2,
+        "capital_yi": 386.0,
+        "shares": 18692494
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 7.3472,
+        "capital_yi": 35.7,
+        "shares": 1728814
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 17.282,
+        "capital_yi": 58.2,
+        "shares": 2818402
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 60.3146,
+        "capital_yi": 2190.6,
+        "shares": 106082324
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 60.26,
+        "capital_yi": 9286.7,
+        "shares": 449719128
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 8.9975,
+        "capital_yi": 35.0,
+        "shares": 1694915
+      }
+    ]
+  },
+  {
+    "ticker": "3017",
+    "name": "奇鋐",
+    "etf_count": 6,
+    "max_weight": 8.529,
+    "total_capital": 396.2,
+    "total_shares": 18732861,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 7.63,
+        "capital_yi": 161.8,
+        "shares": 7650118
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 5.9559,
+        "capital_yi": 28.9,
+        "shares": 1366430
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 8.529,
+        "capital_yi": 28.7,
+        "shares": 1356974
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.8673,
+        "capital_yi": 31.5,
+        "shares": 1489362
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.87,
+        "capital_yi": 134.1,
+        "shares": 6340426
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.8823,
+        "capital_yi": 11.2,
+        "shares": 529551
+      }
+    ]
+  },
+  {
+    "ticker": "2383",
+    "name": "台光電",
+    "etf_count": 6,
+    "max_weight": 9.604,
+    "total_capital": 426.4,
+    "total_shares": 13799353,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 6.84,
+        "capital_yi": 145.1,
+        "shares": 4695793
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 5.5774,
+        "capital_yi": 27.1,
+        "shares": 877023
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 9.604,
+        "capital_yi": 32.4,
+        "shares": 1048544
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.1012,
+        "capital_yi": 40.0,
+        "shares": 1294498
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 1.1,
+        "capital_yi": 169.5,
+        "shares": 5485437
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 3.1632,
+        "capital_yi": 12.3,
+        "shares": 398058
+      }
+    ]
+  },
+  {
+    "ticker": "2885",
+    "name": "元大金",
+    "etf_count": 6,
+    "max_weight": 2.69,
+    "total_capital": 433.8,
+    "total_shares": 753125000.0,
+    "etfs": [
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.001,
+        "capital_yi": 0.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.7767,
+        "capital_yi": 28.2,
+        "shares": 48958333
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.78,
+        "capital_yi": 120.2,
+        "shares": 208680556
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.0307,
+        "capital_yi": 0.1,
+        "shares": 173611
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.69,
+        "capital_yi": 157.5,
+        "shares": 273437500
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.68,
+        "capital_yi": 127.8,
+        "shares": 221875000
       }
     ]
   },
@@ -798,16 +748,16 @@
     "name": "富邦金",
     "etf_count": 5,
     "max_weight": 13.548,
-    "total_capital": 977.0,
-    "total_shares": 763281250.0,
+    "total_capital": 967.1,
+    "total_shares": 770597610.0,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.2499,
-        "capital_yi": 45.4,
-        "shares": 35468750
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 13.548,
+        "capital_yi": 621.2,
+        "shares": 494980080
       },
       {
         "etf_ticker": "00991A",
@@ -818,128 +768,28 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 13.548,
-        "capital_yi": 621.2,
-        "shares": 485312500
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.2105,
+        "capital_yi": 44.0,
+        "shares": 35059761
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 1.25,
-        "capital_yi": 192.6,
-        "shares": 150468750
+        "weight": 1.21,
+        "capital_yi": 186.5,
+        "shares": 148605578
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.47,
-        "capital_yi": 117.8,
-        "shares": 92031250
-      }
-    ]
-  },
-  {
-    "ticker": "2303",
-    "name": "聯電",
-    "etf_count": 5,
-    "max_weight": 4.73,
-    "total_capital": 631.6,
-    "total_shares": 735273575,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.1435,
-        "capital_yi": 41.5,
-        "shares": 48311991
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.65,
-        "capital_yi": 155.2,
-        "shares": 180675204
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 1.59,
-        "capital_yi": 33.7,
-        "shares": 39231665
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 1.14,
-        "capital_yi": 175.7,
-        "shares": 204540163
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 4.73,
-        "capital_yi": 225.5,
-        "shares": 262514552
-      }
-    ]
-  },
-  {
-    "ticker": "1303",
-    "name": "南亞",
-    "etf_count": 5,
-    "max_weight": 5.784,
-    "total_capital": 528.9,
-    "total_shares": 276910995,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.0793,
-        "capital_yi": 39.2,
-        "shares": 20523560
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 2.7586,
-        "capital_yi": 13.4,
-        "shares": 7015707
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 4.96,
-        "capital_yi": 290.4,
-        "shares": 152041885
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 5.784,
-        "capital_yi": 19.5,
-        "shares": 10209424
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 1.08,
-        "capital_yi": 166.4,
-        "shares": 87120419
+        "weight": 2.42,
+        "capital_yi": 115.4,
+        "shares": 91952191
       }
     ]
   },
@@ -948,16 +798,16 @@
     "name": "國泰金",
     "etf_count": 5,
     "max_weight": 13.2477,
-    "total_capital": 934.8,
-    "total_shares": 974765381.0,
+    "total_capital": 933.4,
+    "total_shares": 990870488.0,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 1.0727,
-        "capital_yi": 39.0,
-        "shares": 40667362
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 13.2477,
+        "capital_yi": 607.4,
+        "shares": 644798301
       },
       {
         "etf_ticker": "00991A",
@@ -968,28 +818,178 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 13.2477,
-        "capital_yi": 607.4,
-        "shares": 633368092
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.0618,
+        "capital_yi": 38.6,
+        "shares": 40976645
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 1.07,
-        "capital_yi": 164.9,
-        "shares": 171949948
+        "weight": 1.06,
+        "capital_yi": 163.4,
+        "shares": 173460722
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.59,
-        "capital_yi": 123.5,
-        "shares": 128779979
+        "weight": 2.6,
+        "capital_yi": 124.0,
+        "shares": 131634820
+      }
+    ]
+  },
+  {
+    "ticker": "2603",
+    "name": "長榮",
+    "etf_count": 5,
+    "max_weight": 6.1375,
+    "total_capital": 564.3,
+    "total_shares": 220000000,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 6.1375,
+        "capital_yi": 281.4,
+        "shares": 109707602
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.313,
+        "capital_yi": 1.1,
+        "shares": 428850
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.3241,
+        "capital_yi": 11.8,
+        "shares": 4600390
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.32,
+        "capital_yi": 49.3,
+        "shares": 19220273
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 3.77,
+        "capital_yi": 220.7,
+        "shares": 86042885
+      }
+    ]
+  },
+  {
+    "ticker": "2618",
+    "name": "長榮航",
+    "etf_count": 5,
+    "max_weight": 1.9,
+    "total_capital": 216.7,
+    "total_shares": 474179431,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 0.4445,
+        "capital_yi": 20.4,
+        "shares": 44638950
+      },
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.33,
+        "capital_yi": 7.0,
+        "shares": 15317287
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.279,
+        "capital_yi": 0.9,
+        "shares": 1969365
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.67,
+        "capital_yi": 97.8,
+        "shares": 214004376
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 1.9,
+        "capital_yi": 90.6,
+        "shares": 198249453
+      }
+    ]
+  },
+  {
+    "ticker": "3653",
+    "name": "健策",
+    "etf_count": 5,
+    "max_weight": 5.62,
+    "total_capital": 240.0,
+    "total_shares": 5357142,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 5.62,
+        "capital_yi": 119.2,
+        "shares": 2660714
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.9314,
+        "capital_yi": 9.4,
+        "shares": 209821
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 4.818,
+        "capital_yi": 16.2,
+        "shares": 361607
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4993,
+        "capital_yi": 18.1,
+        "shares": 404018
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.5,
+        "capital_yi": 77.1,
+        "shares": 1720982
       }
     ]
   },
@@ -997,49 +997,49 @@
     "ticker": "2345",
     "name": "智邦",
     "etf_count": 5,
-    "max_weight": 5.8062,
-    "total_capital": 327.9,
-    "total_shares": 19753012,
+    "max_weight": 5.9924,
+    "total_capital": 338.0,
+    "total_shares": 22608695,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.8848,
-        "capital_yi": 32.1,
-        "shares": 1933735
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 5.49,
+        "capital_yi": 116.4,
+        "shares": 7785953
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 5.8062,
-        "capital_yi": 28.2,
-        "shares": 1698795
+        "weight": 5.9924,
+        "capital_yi": 29.1,
+        "shares": 1946488
       },
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 4.555,
-        "capital_yi": 15.4,
-        "shares": 927711
+        "weight": 4.698,
+        "capital_yi": 15.8,
+        "shares": 1056856
       },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 5.35,
-        "capital_yi": 113.5,
-        "shares": 6837349
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.9187,
+        "capital_yi": 33.4,
+        "shares": 2234114
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.9,
-        "capital_yi": 138.7,
-        "shares": 8355422
+        "weight": 0.93,
+        "capital_yi": 143.3,
+        "shares": 9585284
       }
     ]
   },
@@ -1047,49 +1047,49 @@
     "ticker": "3037",
     "name": "欣興",
     "etf_count": 5,
-    "max_weight": 6.484,
-    "total_capital": 311.1,
-    "total_shares": 53088736,
+    "max_weight": 6.631,
+    "total_capital": 319.2,
+    "total_shares": 60000000,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.873,
-        "capital_yi": 31.7,
-        "shares": 5409556
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 4.96,
+        "capital_yi": 105.2,
+        "shares": 19774436
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.1033,
-        "capital_yi": 19.9,
-        "shares": 3395904
+        "weight": 4.1989,
+        "capital_yi": 20.4,
+        "shares": 3834586
       },
       {
         "etf_ticker": "00991A",
         "etf_name": "主動復華未來50",
         "color": "#facc15",
-        "weight": 6.484,
-        "capital_yi": 21.9,
-        "shares": 3737201
+        "weight": 6.631,
+        "capital_yi": 22.3,
+        "shares": 4191729
       },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 4.88,
-        "capital_yi": 103.5,
-        "shares": 17662116
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.8988,
+        "capital_yi": 32.6,
+        "shares": 6127820
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.87,
-        "capital_yi": 134.1,
-        "shares": 22883959
+        "weight": 0.9,
+        "capital_yi": 138.7,
+        "shares": 26071429
       }
     ]
   },
@@ -1097,49 +1097,449 @@
     "ticker": "3443",
     "name": "創意",
     "etf_count": 5,
-    "max_weight": 4.3554,
-    "total_capital": 210.0,
-    "total_shares": 3134329,
+    "max_weight": 4.5174,
+    "total_capital": 218.6,
+    "total_shares": 3625207,
     "etfs": [
       {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.6121,
-        "capital_yi": 22.2,
-        "shares": 331343
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 3.52,
+        "capital_yi": 74.7,
+        "shares": 1238806
       },
       {
         "etf_ticker": "00992A",
         "etf_name": "主動群益科技創新",
         "color": "#818cf8",
-        "weight": 4.3554,
-        "capital_yi": 21.2,
-        "shares": 316418
+        "weight": 4.5174,
+        "capital_yi": 22.0,
+        "shares": 364842
       },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 3.42,
-        "capital_yi": 72.5,
-        "shares": 1082090
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.0163,
-        "capital_yi": 0.1,
-        "shares": 1493
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.6388,
+        "capital_yi": 23.2,
+        "shares": 384743
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.61,
-        "capital_yi": 94.0,
-        "shares": 1402985
+        "weight": 0.64,
+        "capital_yi": 98.6,
+        "shares": 1635158
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.017,
+        "capital_yi": 0.1,
+        "shares": 1658
+      }
+    ]
+  },
+  {
+    "ticker": "2303",
+    "name": "聯電",
+    "etf_count": 5,
+    "max_weight": 4.7,
+    "total_capital": 632.3,
+    "total_shares": 770158343,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 1.38,
+        "capital_yi": 29.3,
+        "shares": 35688185
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.1191,
+        "capital_yi": 40.6,
+        "shares": 49451888
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 1.12,
+        "capital_yi": 172.6,
+        "shares": 210231425
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.83,
+        "capital_yi": 165.7,
+        "shares": 201827040
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 4.7,
+        "capital_yi": 224.1,
+        "shares": 272959805
+      }
+    ]
+  },
+  {
+    "ticker": "2317",
+    "name": "鴻海",
+    "etf_count": 5,
+    "max_weight": 3.89,
+    "total_capital": 846.6,
+    "total_shares": 385694761.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.44,
+        "capital_yi": 9.3,
+        "shares": 4236902
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.002,
+        "capital_yi": 0.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 3.2029,
+        "capital_yi": 116.3,
+        "shares": 52984055
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 3.2,
+        "capital_yi": 493.2,
+        "shares": 224692483
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 3.89,
+        "capital_yi": 227.8,
+        "shares": 103781321
+      }
+    ]
+  },
+  {
+    "ticker": "2301",
+    "name": "光寶科",
+    "etf_count": 5,
+    "max_weight": 3.45,
+    "total_capital": 451.3,
+    "total_shares": 224527363,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.15,
+        "capital_yi": 3.2,
+        "shares": 1592040
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4901,
+        "capital_yi": 17.8,
+        "shares": 8855721
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.49,
+        "capital_yi": 75.5,
+        "shares": 37562189
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 3.25,
+        "capital_yi": 190.3,
+        "shares": 94676617
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 3.45,
+        "capital_yi": 164.5,
+        "shares": 81840796
+      }
+    ]
+  },
+  {
+    "ticker": "2059",
+    "name": "川湖",
+    "etf_count": 5,
+    "max_weight": 6.193,
+    "total_capital": 114.4,
+    "total_shares": 2191570,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 3.7189,
+        "capital_yi": 18.1,
+        "shares": 346743
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 6.193,
+        "capital_yi": 20.9,
+        "shares": 400383
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.3544,
+        "capital_yi": 12.9,
+        "shares": 247126
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.35,
+        "capital_yi": 53.9,
+        "shares": 1032567
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.2005,
+        "capital_yi": 8.6,
+        "shares": 164751
+      }
+    ]
+  },
+  {
+    "ticker": "1303",
+    "name": "南亞",
+    "etf_count": 5,
+    "max_weight": 5.609,
+    "total_capital": 490.2,
+    "total_shares": 267138966,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 2.677,
+        "capital_yi": 13.0,
+        "shares": 7084469
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 5.609,
+        "capital_yi": 18.9,
+        "shares": 10299728
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 1.0537,
+        "capital_yi": 38.3,
+        "shares": 20871935
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 1.05,
+        "capital_yi": 161.8,
+        "shares": 88174387
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 4.41,
+        "capital_yi": 258.2,
+        "shares": 140708447
+      }
+    ]
+  },
+  {
+    "ticker": "2395",
+    "name": "研華",
+    "etf_count": 5,
+    "max_weight": 1.9562,
+    "total_capital": 98.3,
+    "total_shares": 12091020,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.0235,
+        "capital_yi": 5.0,
+        "shares": 615006
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 1.069,
+        "capital_yi": 3.6,
+        "shares": 442804
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4337,
+        "capital_yi": 15.8,
+        "shares": 1943419
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.43,
+        "capital_yi": 66.3,
+        "shares": 8154982
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.9562,
+        "capital_yi": 7.6,
+        "shares": 934809
+      }
+    ]
+  },
+  {
+    "ticker": "2408",
+    "name": "南亞科",
+    "etf_count": 5,
+    "max_weight": 4.45,
+    "total_capital": 340.8,
+    "total_shares": 123254974.0,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.4881,
+        "capital_yi": 2.4,
+        "shares": 867993
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.001,
+        "capital_yi": 0.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4059,
+        "capital_yi": 14.7,
+        "shares": 5316456
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.41,
+        "capital_yi": 63.2,
+        "shares": 22857143
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 4.45,
+        "capital_yi": 260.5,
+        "shares": 94213382
+      }
+    ]
+  },
+  {
+    "ticker": "2880",
+    "name": "華南金",
+    "etf_count": 5,
+    "max_weight": 2.5,
+    "total_capital": 219.8,
+    "total_shares": 620028208.0,
+    "etfs": [
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.001,
+        "capital_yi": 0.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.3967,
+        "capital_yi": 14.4,
+        "shares": 40620592
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.4,
+        "capital_yi": 61.6,
+        "shares": 173765867
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.42,
+        "capital_yi": 24.6,
+        "shares": 69393512
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.5,
+        "capital_yi": 119.2,
+        "shares": 336248237
       }
     ]
   },
@@ -1147,25 +1547,25 @@
     "ticker": "2886",
     "name": "兆豐金",
     "etf_count": 5,
-    "max_weight": 4.97,
-    "total_capital": 406.4,
-    "total_shares": 963033176.0,
+    "max_weight": 4.91,
+    "total_capital": 369.2,
+    "total_shares": 864637003.0,
     "etfs": [
       {
         "etf_ticker": "006208",
         "etf_name": "富邦台50",
         "color": "#60a5fa",
-        "weight": 0.6026,
-        "capital_yi": 21.9,
-        "shares": 51895735
+        "weight": 0.5883,
+        "capital_yi": 21.4,
+        "shares": 50117096
       },
       {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.94,
-        "capital_yi": 55.0,
-        "shares": 130331754
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.59,
+        "capital_yi": 90.9,
+        "shares": 212880562
       },
       {
         "etf_ticker": "00982A",
@@ -1176,546 +1576,20 @@
         "shares": 0.0
       },
       {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.6,
-        "capital_yi": 92.5,
-        "shares": 219194313
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 4.97,
-        "capital_yi": 237.0,
-        "shares": 561611374
-      }
-    ]
-  },
-  {
-    "ticker": "2301",
-    "name": "光寶科",
-    "etf_count": 5,
-    "max_weight": 3.26,
-    "total_capital": 416.9,
-    "total_shares": 197582938,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.4693,
-        "capital_yi": 17.0,
-        "shares": 8056872
-      },
-      {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 2.92,
-        "capital_yi": 171.0,
-        "shares": 81042654
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.05,
-        "capital_yi": 1.1,
-        "shares": 521327
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.47,
-        "capital_yi": 72.4,
-        "shares": 34312796
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 3.26,
-        "capital_yi": 155.4,
-        "shares": 73649289
-      }
-    ]
-  },
-  {
-    "ticker": "3653",
-    "name": "健策",
-    "etf_count": 5,
-    "max_weight": 5.31,
-    "total_capital": 225.9,
-    "total_shares": 4568251,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.4652,
-        "capital_yi": 16.9,
-        "shares": 341759
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.8105,
-        "capital_yi": 8.8,
-        "shares": 177958
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 4.519,
-        "capital_yi": 15.2,
-        "shares": 307381
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 5.31,
-        "capital_yi": 112.6,
-        "shares": 2277048
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.47,
-        "capital_yi": 72.4,
-        "shares": 1464105
-      }
-    ]
-  },
-  {
-    "ticker": "2395",
-    "name": "研華",
-    "etf_count": 5,
-    "max_weight": 2.0206,
-    "total_capital": 102.4,
-    "total_shares": 12518338,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.4475,
-        "capital_yi": 16.3,
-        "shares": 1992665
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.0625,
-        "capital_yi": 5.2,
-        "shares": 635697
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 1.111,
-        "capital_yi": 3.7,
-        "shares": 452323
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.0206,
-        "capital_yi": 7.9,
-        "shares": 965770
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.45,
-        "capital_yi": 69.3,
-        "shares": 8471883
-      }
-    ]
-  },
-  {
-    "ticker": "2408",
-    "name": "南亞科",
-    "etf_count": 5,
-    "max_weight": 4.36,
-    "total_capital": 339.6,
-    "total_shares": 117712305.0,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.4258,
-        "capital_yi": 15.5,
-        "shares": 5372617
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.5151,
-        "capital_yi": 2.5,
-        "shares": 866551
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 4.36,
-        "capital_yi": 255.3,
-        "shares": 88492201
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.001,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.43,
-        "capital_yi": 66.3,
-        "shares": 22980936
-      }
-    ]
-  },
-  {
-    "ticker": "2880",
-    "name": "華南金",
-    "etf_count": 5,
-    "max_weight": 2.44,
-    "total_capital": 249.8,
-    "total_shares": 717816091.0,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.393,
-        "capital_yi": 14.3,
-        "shares": 41091954
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.01,
-        "capital_yi": 59.1,
-        "shares": 169827586
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.001,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
         "weight": 0.39,
-        "capital_yi": 60.1,
-        "shares": 172701149
+        "capital_yi": 22.8,
+        "shares": 53395785
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.44,
-        "capital_yi": 116.3,
-        "shares": 334195402
-      }
-    ]
-  },
-  {
-    "ticker": "2059",
-    "name": "川湖",
-    "etf_count": 5,
-    "max_weight": 6.033,
-    "total_capital": 111.1,
-    "total_shares": 2031078,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.3429,
-        "capital_yi": 12.5,
-        "shares": 228519
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 3.6207,
-        "capital_yi": 17.6,
-        "shares": 321755
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 6.033,
-        "capital_yi": 20.3,
-        "shares": 371115
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.1317,
-        "capital_yi": 8.3,
-        "shares": 151737
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.34,
-        "capital_yi": 52.4,
-        "shares": 957952
-      }
-    ]
-  },
-  {
-    "ticker": "2603",
-    "name": "長榮",
-    "etf_count": 5,
-    "max_weight": 6.1375,
-    "total_capital": 570.9,
-    "total_shares": 220000000,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.3327,
-        "capital_yi": 12.1,
-        "shares": 4662813
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 3.85,
-        "capital_yi": 225.4,
-        "shares": 86859345
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.323,
-        "capital_yi": 1.1,
-        "shares": 423892
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 6.1375,
-        "capital_yi": 281.4,
-        "shares": 108439306
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.33,
-        "capital_yi": 50.9,
-        "shares": 19614644
-      }
-    ]
-  },
-  {
-    "ticker": "2618",
-    "name": "長榮航",
-    "etf_count": 5,
-    "max_weight": 1.93,
-    "total_capital": 220.1,
-    "total_shares": 470802140,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.7,
-        "capital_yi": 99.5,
-        "shares": 212834225
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.288,
-        "capital_yi": 1.0,
-        "shares": 2139037
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.34,
-        "capital_yi": 7.2,
-        "shares": 15401070
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 0.4445,
-        "capital_yi": 20.4,
-        "shares": 43636364
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 1.93,
-        "capital_yi": 92.0,
-        "shares": 196791444
-      }
-    ]
-  },
-  {
-    "ticker": "2308",
-    "name": "台達電",
-    "etf_count": 4,
-    "max_weight": 3.53,
-    "total_capital": 509.2,
-    "total_shares": 48037736.0,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 2.2827,
-        "capital_yi": 82.9,
-        "shares": 7820755
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.002,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 3.53,
-        "capital_yi": 74.9,
-        "shares": 7066038
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 2.28,
-        "capital_yi": 351.4,
-        "shares": 33150943
-      }
-    ]
-  },
-  {
-    "ticker": "2327",
-    "name": "國巨*",
-    "etf_count": 4,
-    "max_weight": 3.3,
-    "total_capital": 185.5,
-    "total_shares": 54639176,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.5998,
-        "capital_yi": 21.8,
-        "shares": 6421208
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 3.3,
-        "capital_yi": 70.0,
-        "shares": 20618557
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.3157,
-        "capital_yi": 1.2,
-        "shares": 353461
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.6,
-        "capital_yi": 92.5,
-        "shares": 27245950
-      }
-    ]
-  },
-  {
-    "ticker": "6446",
-    "name": "藥華藥",
-    "etf_count": 4,
-    "max_weight": 0.5451,
-    "total_capital": 103.6,
-    "total_shares": 7818868.0,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.5451,
-        "capital_yi": 19.8,
-        "shares": 1494340
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.003,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.1641,
-        "capital_yi": 0.6,
-        "shares": 45283
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.54,
-        "capital_yi": 83.2,
-        "shares": 6279245
+        "weight": 4.91,
+        "capital_yi": 234.1,
+        "shares": 548243560
       }
     ]
   },
@@ -1724,32 +1598,24 @@
     "name": "凱基金",
     "etf_count": 4,
     "max_weight": 5.2905,
-    "total_capital": 489.3,
-    "total_shares": 1722887324,
+    "total_capital": 487.4,
+    "total_shares": 1737611408,
     "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.5274,
-        "capital_yi": 19.2,
-        "shares": 67605634
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.49,
-        "capital_yi": 145.8,
-        "shares": 513380282
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 5.2905,
         "capital_yi": 242.6,
-        "shares": 854225352
+        "shares": 864884135
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.5259,
+        "capital_yi": 19.1,
+        "shares": 68092692
       },
       {
         "etf_ticker": "0050",
@@ -1757,511 +1623,15 @@
         "color": "#4a9eff",
         "weight": 0.53,
         "capital_yi": 81.7,
-        "shares": 287676056
-      }
-    ]
-  },
-  {
-    "ticker": "2890",
-    "name": "永豐金",
-    "etf_count": 4,
-    "max_weight": 3.01,
-    "total_capital": 384.3,
-    "total_shares": 1182461538,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.517,
-        "capital_yi": 18.8,
-        "shares": 57846154
+        "shares": 291265597
       },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 3.01,
-        "capital_yi": 176.2,
-        "shares": 542153846
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.52,
-        "capital_yi": 80.1,
-        "shares": 246461538
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.29,
-        "capital_yi": 109.2,
-        "shares": 336000000
-      }
-    ]
-  },
-  {
-    "ticker": "1216",
-    "name": "統一",
-    "etf_count": 4,
-    "max_weight": 3.4,
-    "total_capital": 413.0,
-    "total_shares": 534974093,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.4543,
-        "capital_yi": 16.5,
-        "shares": 21373057
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.82,
-        "capital_yi": 165.1,
-        "shares": 213860104
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.45,
-        "capital_yi": 69.3,
-        "shares": 89766839
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 3.4,
-        "capital_yi": 162.1,
-        "shares": 209974093
-      }
-    ]
-  },
-  {
-    "ticker": "3008",
-    "name": "大立光",
-    "etf_count": 4,
-    "max_weight": 4.5625,
-    "total_capital": 115.0,
-    "total_shares": 2767750,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.4304,
-        "capital_yi": 15.6,
-        "shares": 375451
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 4.5625,
-        "capital_yi": 22.2,
-        "shares": 534296
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.8076,
-        "capital_yi": 10.9,
-        "shares": 262335
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.43,
-        "capital_yi": 66.3,
-        "shares": 1595668
-      }
-    ]
-  },
-  {
-    "ticker": "2344",
-    "name": "華邦電",
-    "etf_count": 4,
-    "max_weight": 2.65,
-    "total_capital": 227.2,
-    "total_shares": 218461538,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.3694,
-        "capital_yi": 13.4,
-        "shares": 12884615
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.3324,
-        "capital_yi": 1.6,
-        "shares": 1538462
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.65,
-        "capital_yi": 155.2,
-        "shares": 149230769
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.37,
-        "capital_yi": 57.0,
-        "shares": 54807692
-      }
-    ]
-  },
-  {
-    "ticker": "4958",
-    "name": "臻鼎-KY",
-    "etf_count": 4,
-    "max_weight": 2.04,
-    "total_capital": 146.4,
-    "total_shares": 52567324,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.2511,
-        "capital_yi": 9.1,
-        "shares": 3267504
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.3762,
-        "capital_yi": 1.5,
-        "shares": 538600
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.25,
-        "capital_yi": 38.5,
-        "shares": 13824057
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.04,
-        "capital_yi": 97.3,
-        "shares": 34937163
-      }
-    ]
-  },
-  {
-    "ticker": "2368",
-    "name": "金像電",
-    "etf_count": 4,
-    "max_weight": 2.38,
-    "total_capital": 104.1,
-    "total_shares": 16114551,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.2504,
-        "capital_yi": 9.1,
-        "shares": 1408669
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 2.38,
-        "capital_yi": 50.5,
-        "shares": 7817337
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.543,
-        "capital_yi": 6.0,
-        "shares": 928793
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.25,
-        "capital_yi": 38.5,
-        "shares": 5959752
-      }
-    ]
-  },
-  {
-    "ticker": "3665",
-    "name": "貿聯-KY",
-    "etf_count": 4,
-    "max_weight": 3.7872,
-    "total_capital": 114.6,
-    "total_shares": 9059288,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.2498,
-        "capital_yi": 9.1,
-        "shares": 719368
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 3.7872,
-        "capital_yi": 18.4,
-        "shares": 1454545
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 2.29,
-        "capital_yi": 48.6,
-        "shares": 3841897
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.25,
-        "capital_yi": 38.5,
-        "shares": 3043478
-      }
-    ]
-  },
-  {
-    "ticker": "4904",
-    "name": "遠傳",
-    "etf_count": 4,
-    "max_weight": 2.85,
-    "total_capital": 325.1,
-    "total_shares": 317170732,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.216,
-        "capital_yi": 7.8,
-        "shares": 7609756
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.52,
-        "capital_yi": 147.5,
-        "shares": 143902439
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.22,
-        "capital_yi": 33.9,
-        "shares": 33073171
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.85,
-        "capital_yi": 135.9,
-        "shares": 132585366
-      }
-    ]
-  },
-  {
-    "ticker": "3045",
-    "name": "台灣大",
-    "etf_count": 4,
-    "max_weight": 3.62,
-    "total_capital": 368.5,
-    "total_shares": 291304348,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.2142,
-        "capital_yi": 7.8,
-        "shares": 6166008
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 2.66,
-        "capital_yi": 155.7,
-        "shares": 123083004
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.21,
-        "capital_yi": 32.4,
-        "shares": 25612648
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 3.62,
-        "capital_yi": 172.6,
-        "shares": 136442688
-      }
-    ]
-  },
-  {
-    "ticker": "8046",
-    "name": "南電",
-    "etf_count": 4,
-    "max_weight": 2.805,
-    "total_capital": 41.5,
-    "total_shares": 8400810,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.1331,
-        "capital_yi": 4.8,
-        "shares": 971660
-      },
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.4757,
-        "capital_yi": 7.2,
-        "shares": 1457490
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 2.805,
-        "capital_yi": 9.5,
-        "shares": 1923077
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.13,
-        "capital_yi": 20.0,
-        "shares": 4048583
-      }
-    ]
-  },
-  {
-    "ticker": "6223",
-    "name": "旺矽",
-    "etf_count": 4,
-    "max_weight": 3.68,
-    "total_capital": 113.1,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 3.0986,
-        "capital_yi": 15.1,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 3.121,
-        "capital_yi": 10.5,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 3.68,
-        "capital_yi": 78.1,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.4177,
-        "capital_yi": 9.4,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "3044",
-    "name": "健鼎",
-    "etf_count": 4,
-    "max_weight": 2.1559,
-    "total_capital": 114.5,
-    "total_shares": 22808766,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.8331,
-        "capital_yi": 4.0,
-        "shares": 796813
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.73,
-        "capital_yi": 101.3,
-        "shares": 20179283
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.25,
-        "capital_yi": 0.8,
-        "shares": 159363
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.1559,
-        "capital_yi": 8.4,
-        "shares": 1673307
+        "weight": 2.46,
+        "capital_yi": 144.0,
+        "shares": 513368984
       }
     ]
   },
@@ -2270,59 +1640,51 @@
     "name": "技嘉",
     "etf_count": 4,
     "max_weight": 1.388,
-    "total_capital": 179.0,
-    "total_shares": 72764228,
+    "total_capital": 173.6,
+    "total_shares": 73403806,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.88,
-        "capital_yi": 51.5,
-        "shares": 20934959
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 1.388,
         "capital_yi": 63.6,
-        "shares": 25853659
+        "shares": 26892178
       },
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.2242,
-        "capital_yi": 4.8,
-        "shares": 1951220
+        "weight": 1.2167,
+        "capital_yi": 4.7,
+        "shares": 1987315
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.78,
+        "capital_yi": 45.7,
+        "shares": 19323467
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 1.24,
-        "capital_yi": 59.1,
-        "shares": 24024390
+        "weight": 1.25,
+        "capital_yi": 59.6,
+        "shares": 25200846
       }
     ]
   },
   {
     "ticker": "202701TX",
-    "name": "臺股期貨",
+    "name": "台指期",
     "etf_count": 4,
-    "max_weight": 2.24,
-    "total_capital": 329.1,
+    "max_weight": 2.28,
+    "total_capital": 349.3,
     "total_shares": 0.0,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.5,
-        "capital_yi": 87.8,
-        "shares": 0.0
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
@@ -2335,103 +1697,505 @@
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.48,
-        "capital_yi": 74.0,
+        "weight": 0.47,
+        "capital_yi": 72.4,
         "shares": 0.0
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.24,
-        "capital_yi": 106.8,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "2412",
-    "name": "中華電",
-    "etf_count": 3,
-    "max_weight": 6.72,
-    "total_capital": 467.1,
-    "total_shares": 270782608,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.7721,
-        "capital_yi": 28.0,
-        "shares": 16231884
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.77,
-        "capital_yi": 118.7,
-        "shares": 68811594
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 6.72,
-        "capital_yi": 320.4,
-        "shares": 185739130
-      }
-    ]
-  },
-  {
-    "ticker": "2884",
-    "name": "玉山金",
-    "etf_count": 3,
-    "max_weight": 2.35,
-    "total_capital": 272.6,
-    "total_shares": 716425756,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.7061,
-        "capital_yi": 25.6,
-        "shares": 67279895
       },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 2.35,
-        "capital_yi": 137.6,
-        "shares": 361629435
+        "weight": 1.84,
+        "capital_yi": 107.7,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.28,
+        "capital_yi": 108.7,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "2308",
+    "name": "台達電",
+    "etf_count": 4,
+    "max_weight": 3.56,
+    "total_capital": 519.2,
+    "total_shares": 52444445.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 3.56,
+        "capital_yi": 75.5,
+        "shares": 7626263
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.002,
+        "capital_yi": 0.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 2.3299,
+        "capital_yi": 84.6,
+        "shares": 8545455
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.71,
-        "capital_yi": 109.4,
-        "shares": 287516426
+        "weight": 2.33,
+        "capital_yi": 359.1,
+        "shares": 36272727
       }
     ]
   },
   {
-    "ticker": "2892",
-    "name": "第一金",
-    "etf_count": 3,
-    "max_weight": 2.35,
-    "total_capital": 195.7,
-    "total_shares": 593030302,
+    "ticker": "6223",
+    "name": "旺矽",
+    "etf_count": 4,
+    "max_weight": 3.53,
+    "total_capital": 108.6,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 3.53,
+        "capital_yi": 74.9,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 2.9917,
+        "capital_yi": 14.5,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 3.011,
+        "capital_yi": 10.1,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.3461,
+        "capital_yi": 9.1,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "2327",
+    "name": "國巨*",
+    "etf_count": 4,
+    "max_weight": 3.23,
+    "total_capital": 182.1,
+    "total_shares": 57084640,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 3.23,
+        "capital_yi": 68.5,
+        "shares": 21473354
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.5929,
+        "capital_yi": 21.5,
+        "shares": 6739812
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.59,
+        "capital_yi": 90.9,
+        "shares": 28495298
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.3118,
+        "capital_yi": 1.2,
+        "shares": 376176
+      }
+    ]
+  },
+  {
+    "ticker": "2368",
+    "name": "金像電",
+    "etf_count": 4,
+    "max_weight": 2.4,
+    "total_capital": 104.8,
+    "total_shares": 17853492,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 2.4,
+        "capital_yi": 50.9,
+        "shares": 8671210
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.2549,
+        "capital_yi": 9.3,
+        "shares": 1584327
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.25,
+        "capital_yi": 38.5,
+        "shares": 6558773
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.569,
+        "capital_yi": 6.1,
+        "shares": 1039182
+      }
+    ]
+  },
+  {
+    "ticker": "3665",
+    "name": "貿聯-KY",
+    "etf_count": 4,
+    "max_weight": 2.4597,
+    "total_capital": 105.0,
+    "total_shares": 9170306,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 2.22,
+        "capital_yi": 47.1,
+        "shares": 4113537
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 2.4597,
+        "capital_yi": 12.0,
+        "shares": 1048035
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.245,
+        "capital_yi": 8.9,
+        "shares": 777293
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.24,
+        "capital_yi": 37.0,
+        "shares": 3231441
+      }
+    ]
+  },
+  {
+    "ticker": "3008",
+    "name": "大立光",
+    "etf_count": 4,
+    "max_weight": 4.4563,
+    "total_capital": 112.5,
+    "total_shares": 2925877,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 4.4563,
+        "capital_yi": 21.7,
+        "shares": 564369
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4229,
+        "capital_yi": 15.4,
+        "shares": 400520
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.42,
+        "capital_yi": 64.7,
+        "shares": 1682705
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.7561,
+        "capital_yi": 10.7,
+        "shares": 278283
+      }
+    ]
+  },
+  {
+    "ticker": "8046",
+    "name": "南電",
+    "etf_count": 4,
+    "max_weight": 2.809,
+    "total_capital": 41.6,
+    "total_shares": 9348315,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.4787,
+        "capital_yi": 7.2,
+        "shares": 1617978
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 2.809,
+        "capital_yi": 9.5,
+        "shares": 2134831
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.1342,
+        "capital_yi": 4.9,
+        "shares": 1101124
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.13,
+        "capital_yi": 20.0,
+        "shares": 4494382
+      }
+    ]
+  },
+  {
+    "ticker": "3044",
+    "name": "健鼎",
+    "etf_count": 4,
+    "max_weight": 2.127,
+    "total_capital": 113.2,
+    "total_shares": 23756558,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.8177,
+        "capital_yi": 4.0,
+        "shares": 839454
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.246,
+        "capital_yi": 0.8,
+        "shares": 167891
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.127,
+        "capital_yi": 8.3,
+        "shares": 1741868
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.71,
+        "capital_yi": 100.1,
+        "shares": 21007345
+      }
+    ]
+  },
+  {
+    "ticker": "2344",
+    "name": "華邦電",
+    "etf_count": 4,
+    "max_weight": 2.57,
+    "total_capital": 218.7,
+    "total_shares": 218700000,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.3165,
+        "capital_yi": 1.5,
+        "shares": 1500000
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.3537,
+        "capital_yi": 12.8,
+        "shares": 12800000
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.35,
+        "capital_yi": 53.9,
+        "shares": 53900000
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.57,
+        "capital_yi": 150.5,
+        "shares": 150500000
+      }
+    ]
+  },
+  {
+    "ticker": "6446",
+    "name": "藥華藥",
+    "etf_count": 4,
+    "max_weight": 0.5303,
+    "total_capital": 101.6,
+    "total_shares": 7031141.0,
+    "etfs": [
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.003,
+        "capital_yi": 0.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.5303,
+        "capital_yi": 19.3,
+        "shares": 1335640
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.53,
+        "capital_yi": 81.7,
+        "shares": 5653979
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.1595,
+        "capital_yi": 0.6,
+        "shares": 41522
+      }
+    ]
+  },
+  {
+    "ticker": "2890",
+    "name": "永豐金",
+    "etf_count": 4,
+    "max_weight": 2.95,
+    "total_capital": 382.1,
+    "total_shares": 1195931141,
     "etfs": [
       {
         "etf_ticker": "006208",
         "etf_name": "富邦台50",
         "color": "#60a5fa",
-        "weight": 0.4366,
-        "capital_yi": 15.9,
-        "shares": 48181818
+        "weight": 0.5158,
+        "capital_yi": 18.7,
+        "shares": 58528951
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.52,
+        "capital_yi": 80.1,
+        "shares": 250704225
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.95,
+        "capital_yi": 172.7,
+        "shares": 540532081
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.32,
+        "capital_yi": 110.6,
+        "shares": 346165884
+      }
+    ]
+  },
+  {
+    "ticker": "1216",
+    "name": "統一",
+    "etf_count": 4,
+    "max_weight": 3.36,
+    "total_capital": 407.5,
+    "total_shares": 529220779,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4435,
+        "capital_yi": 16.1,
+        "shares": 20909091
       },
       {
         "etf_ticker": "0050",
@@ -2439,287 +2203,149 @@
         "color": "#4a9eff",
         "weight": 0.44,
         "capital_yi": 67.8,
-        "shares": 205454545
+        "shares": 88051948
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.79,
+        "capital_yi": 163.4,
+        "shares": 212207792
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.35,
-        "capital_yi": 112.0,
-        "shares": 339393939
+        "weight": 3.36,
+        "capital_yi": 160.2,
+        "shares": 208051948
       }
     ]
   },
   {
-    "ticker": "6505",
-    "name": "台塑化",
-    "etf_count": 3,
-    "max_weight": 1.14,
-    "total_capital": 85.8,
-    "total_shares": 116417910,
+    "ticker": "4958",
+    "name": "臻鼎-KY",
+    "etf_count": 4,
+    "max_weight": 2.04,
+    "total_capital": 146.2,
+    "total_shares": 56122841,
     "etfs": [
       {
         "etf_ticker": "006208",
         "etf_name": "富邦台50",
         "color": "#60a5fa",
-        "weight": 0.1027,
-        "capital_yi": 3.7,
-        "shares": 5020353
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.14,
-        "capital_yi": 66.7,
-        "shares": 90502035
+        "weight": 0.247,
+        "capital_yi": 9.0,
+        "shares": 3454894
       },
       {
         "etf_ticker": "0050",
         "etf_name": "元大台灣50",
         "color": "#4a9eff",
-        "weight": 0.1,
-        "capital_yi": 15.4,
-        "shares": 20895522
-      }
-    ]
-  },
-  {
-    "ticker": "8996",
-    "name": "高力",
-    "etf_count": 3,
-    "max_weight": 5.6702,
-    "total_capital": 42.6,
-    "total_shares": 3380952,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 5.6702,
-        "capital_yi": 27.6,
-        "shares": 2190476
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.49,
-        "capital_yi": 10.4,
-        "shares": 825397
+        "weight": 0.25,
+        "capital_yi": 38.5,
+        "shares": 14779271
       },
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.1725,
-        "capital_yi": 4.6,
-        "shares": 365079
-      }
-    ]
-  },
-  {
-    "ticker": "5274",
-    "name": "信驊",
-    "etf_count": 3,
-    "max_weight": 3.917,
-    "total_capital": 45.9,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 2.496,
-        "capital_yi": 12.1,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 3.917,
-        "capital_yi": 13.2,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.97,
-        "capital_yi": 20.6,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "3036",
-    "name": "文曄",
-    "etf_count": 3,
-    "max_weight": 2.2573,
-    "total_capital": 218.2,
-    "total_shares": 113942558,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.6582,
-        "capital_yi": 8.1,
-        "shares": 4229765
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.82,
-        "capital_yi": 106.6,
-        "shares": 55665796
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 2.2573,
-        "capital_yi": 103.5,
-        "shares": 54046997
-      }
-    ]
-  },
-  {
-    "ticker": "6274",
-    "name": "台燿",
-    "etf_count": 3,
-    "max_weight": 1.65,
-    "total_capital": 43.7,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.7776,
-        "capital_yi": 3.8,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 1.65,
-        "capital_yi": 35.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.254,
-        "capital_yi": 4.9,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "2455",
-    "name": "全新",
-    "etf_count": 3,
-    "max_weight": 1.2497,
-    "total_capital": 8.7,
-    "total_shares": 2939189,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.7004,
-        "capital_yi": 3.4,
-        "shares": 1148649
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.02,
-        "capital_yi": 0.4,
-        "shares": 135135
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.2497,
-        "capital_yi": 4.9,
-        "shares": 1655405
-      }
-    ]
-  },
-  {
-    "ticker": "6213",
-    "name": "聯茂",
-    "etf_count": 3,
-    "max_weight": 1.5404,
-    "total_capital": 39.1,
-    "total_shares": 8978187,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.6505,
-        "capital_yi": 3.2,
-        "shares": 734788
-      },
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.51,
-        "capital_yi": 29.9,
-        "shares": 6865672
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.5404,
-        "capital_yi": 6.0,
-        "shares": 1377727
-      }
-    ]
-  },
-  {
-    "ticker": "2379",
-    "name": "瑞昱",
-    "etf_count": 3,
-    "max_weight": 3.46,
-    "total_capital": 382.2,
-    "total_shares": 44964707,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 3.15,
-        "capital_yi": 184.4,
-        "shares": 21694118
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 0.7154,
-        "capital_yi": 32.8,
-        "shares": 3858824
+        "weight": 0.3697,
+        "capital_yi": 1.4,
+        "shares": 537428
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 3.46,
-        "capital_yi": 165.0,
-        "shares": 19411765
+        "weight": 2.04,
+        "capital_yi": 97.3,
+        "shares": 37351248
+      }
+    ]
+  },
+  {
+    "ticker": "3045",
+    "name": "台灣大",
+    "etf_count": 4,
+    "max_weight": 3.58,
+    "total_capital": 363.5,
+    "total_shares": 289641434,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.2091,
+        "capital_yi": 7.6,
+        "shares": 6055777
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.21,
+        "capital_yi": 32.4,
+        "shares": 25816733
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.61,
+        "capital_yi": 152.8,
+        "shares": 121752988
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 3.58,
+        "capital_yi": 170.7,
+        "shares": 136015936
+      }
+    ]
+  },
+  {
+    "ticker": "4904",
+    "name": "遠傳",
+    "etf_count": 4,
+    "max_weight": 2.79,
+    "total_capital": 316.4,
+    "total_shares": 310196078,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.2088,
+        "capital_yi": 7.6,
+        "shares": 7450980
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.21,
+        "capital_yi": 32.4,
+        "shares": 31764706
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.45,
+        "capital_yi": 143.4,
+        "shares": 140588235
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.79,
+        "capital_yi": 133.0,
+        "shares": 130392157
       }
     ]
   },
@@ -2728,32 +2354,66 @@
     "name": "聯詠",
     "etf_count": 3,
     "max_weight": 2.8564,
-    "total_capital": 338.4,
-    "total_shares": 76044943,
+    "total_capital": 334.6,
+    "total_shares": 76305587,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.84,
-        "capital_yi": 107.7,
-        "shares": 24202247
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 2.8564,
         "capital_yi": 131.0,
-        "shares": 29438202
+        "shares": 29874572
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.8,
+        "capital_yi": 105.4,
+        "shares": 24036488
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 2.09,
-        "capital_yi": 99.7,
-        "shares": 22404494
+        "weight": 2.06,
+        "capital_yi": 98.2,
+        "shares": 22394527
+      }
+    ]
+  },
+  {
+    "ticker": "3036",
+    "name": "文曄",
+    "etf_count": 3,
+    "max_weight": 2.2573,
+    "total_capital": 226.2,
+    "total_shares": 114242424,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 2.2573,
+        "capital_yi": 103.5,
+        "shares": 52272727
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.7433,
+        "capital_yi": 8.5,
+        "shares": 4292929
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.95,
+        "capital_yi": 114.2,
+        "shares": 57676768
       }
     ]
   },
@@ -2761,371 +2421,373 @@
     "ticker": "3702",
     "name": "大聯大",
     "etf_count": 3,
-    "max_weight": 1.4279,
-    "total_capital": 128.3,
-    "total_shares": 149708284,
+    "max_weight": 1.5072,
+    "total_capital": 132.2,
+    "total_shares": 151085715,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.0,
-        "capital_yi": 58.5,
-        "shares": 68261377
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 1.4006,
         "capital_yi": 64.2,
-        "shares": 74912485
+        "shares": 73371429
       },
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.4279,
-        "capital_yi": 5.6,
-        "shares": 6534422
-      }
-    ]
-  },
-  {
-    "ticker": "2360",
-    "name": "致茂",
-    "etf_count": 2,
-    "max_weight": 0.3828,
-    "total_capital": 72.5,
-    "total_shares": 7615546,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.3828,
-        "capital_yi": 13.9,
-        "shares": 1460084
+        "weight": 1.5072,
+        "capital_yi": 5.9,
+        "shares": 6742857
       },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.38,
-        "capital_yi": 58.6,
-        "shares": 6155462
-      }
-    ]
-  },
-  {
-    "ticker": "5880",
-    "name": "合庫金",
-    "etf_count": 2,
-    "max_weight": 0.3139,
-    "total_capital": 59.2,
-    "total_shares": 238709677,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.3139,
-        "capital_yi": 11.4,
-        "shares": 45967742
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.31,
-        "capital_yi": 47.8,
-        "shares": 192741935
-      }
-    ]
-  },
-  {
-    "ticker": "1301",
-    "name": "台塑",
-    "etf_count": 2,
-    "max_weight": 0.29,
-    "total_capital": 55.1,
-    "total_shares": 94027303,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.287,
-        "capital_yi": 10.4,
-        "shares": 17747440
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.29,
-        "capital_yi": 44.7,
-        "shares": 76279863
-      }
-    ]
-  },
-  {
-    "ticker": "7769",
-    "name": "鴻勁",
-    "etf_count": 2,
-    "max_weight": 0.17,
-    "total_capital": 32.2,
-    "total_shares": 1222011,
-    "etfs": [
-      {
-        "etf_ticker": "006208",
-        "etf_name": "富邦台50",
-        "color": "#60a5fa",
-        "weight": 0.1663,
-        "capital_yi": 6.0,
-        "shares": 227704
-      },
-      {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.17,
-        "capital_yi": 26.2,
-        "shares": 994307
-      }
-    ]
-  },
-  {
-    "ticker": "3661",
-    "name": "世芯-KY",
-    "etf_count": 2,
-    "max_weight": 4.4059,
-    "total_capital": 22.9,
-    "total_shares": 490889,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 4.4059,
-        "capital_yi": 21.4,
-        "shares": 458735
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.3748,
-        "capital_yi": 1.5,
-        "shares": 32154
-      }
-    ]
-  },
-  {
-    "ticker": "3491",
-    "name": "昇達科",
-    "etf_count": 2,
-    "max_weight": 5.4853,
-    "total_capital": 34.0,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 2.6138,
-        "capital_yi": 12.7,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 5.4853,
-        "capital_yi": 21.3,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "3189",
-    "name": "景碩",
-    "etf_count": 2,
-    "max_weight": 3.725,
-    "total_capital": 19.2,
-    "total_shares": 4879288,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.3554,
-        "capital_yi": 6.6,
-        "shares": 1677255
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 3.725,
-        "capital_yi": 12.6,
-        "shares": 3202033
-      }
-    ]
-  },
-  {
-    "ticker": "2404",
-    "name": "漢唐",
-    "etf_count": 2,
-    "max_weight": 0.943,
-    "total_capital": 5.6,
-    "total_shares": 600858,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.943,
-        "capital_yi": 4.6,
-        "shares": 493562
-      },
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.283,
-        "capital_yi": 1.0,
-        "shares": 107296
-      }
-    ]
-  },
-  {
-    "ticker": "3264",
-    "name": "欣銓",
-    "etf_count": 2,
-    "max_weight": 0.8254,
-    "total_capital": 8.0,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.8254,
-        "capital_yi": 4.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.19,
-        "capital_yi": 4.0,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "6139",
-    "name": "亞翔",
-    "etf_count": 2,
-    "max_weight": 6.2809,
-    "total_capital": 27.2,
-    "total_shares": 4548495,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.5814,
-        "capital_yi": 2.8,
-        "shares": 468227
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 6.2809,
-        "capital_yi": 24.4,
-        "shares": 4080268
-      }
-    ]
-  },
-  {
-    "ticker": "8299",
-    "name": "群聯",
-    "etf_count": 2,
-    "max_weight": 2.75,
-    "total_capital": 133.3,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.456,
-        "capital_yi": 2.2,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 2.75,
-        "capital_yi": 131.1,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "2351",
-    "name": "順德",
-    "etf_count": 2,
-    "max_weight": 0.325,
-    "total_capital": 2.8,
-    "total_shares": 2488889,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.325,
-        "capital_yi": 1.6,
-        "shares": 1422222
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.3172,
-        "capital_yi": 1.2,
-        "shares": 1066667
-      }
-    ]
-  },
-  {
-    "ticker": "5876",
-    "name": "上海商銀",
-    "etf_count": 2,
-    "max_weight": 1.9,
-    "total_capital": 186.0,
-    "total_shares": 371257485,
-    "etfs": [
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 1.63,
-        "capital_yi": 95.4,
-        "shares": 190419162
+        "weight": 1.06,
+        "capital_yi": 62.1,
+        "shares": 70971429
+      }
+    ]
+  },
+  {
+    "ticker": "2379",
+    "name": "瑞昱",
+    "etf_count": 3,
+    "max_weight": 3.32,
+    "total_capital": 367.9,
+    "total_shares": 42978973,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 0.7154,
+        "capital_yi": 32.8,
+        "shares": 3831776
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 3.02,
+        "capital_yi": 176.8,
+        "shares": 20654206
       },
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 1.9,
-        "capital_yi": 90.6,
-        "shares": 180838323
+        "weight": 3.32,
+        "capital_yi": 158.3,
+        "shares": 18492991
+      }
+    ]
+  },
+  {
+    "ticker": "6274",
+    "name": "台燿",
+    "etf_count": 3,
+    "max_weight": 1.62,
+    "total_capital": 43.0,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 1.62,
+        "capital_yi": 34.4,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.7709,
+        "capital_yi": 3.7,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.2495,
+        "capital_yi": 4.9,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "5274",
+    "name": "信驊",
+    "etf_count": 3,
+    "max_weight": 3.451,
+    "total_capital": 40.3,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.85,
+        "capital_yi": 18.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 2.2009,
+        "capital_yi": 10.7,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 3.451,
+        "capital_yi": 11.6,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "8996",
+    "name": "高力",
+    "etf_count": 3,
+    "max_weight": 5.8903,
+    "total_capital": 44.2,
+    "total_shares": 3894273,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.51,
+        "capital_yi": 10.8,
+        "shares": 951542
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 5.8903,
+        "capital_yi": 28.6,
+        "shares": 2519824
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.2242,
+        "capital_yi": 4.8,
+        "shares": 422907
+      }
+    ]
+  },
+  {
+    "ticker": "2455",
+    "name": "全新",
+    "etf_count": 3,
+    "max_weight": 1.2234,
+    "total_capital": 8.5,
+    "total_shares": 3189494,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.02,
+        "capital_yi": 0.4,
+        "shares": 150094
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.6822,
+        "capital_yi": 3.3,
+        "shares": 1238274
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.2234,
+        "capital_yi": 4.8,
+        "shares": 1801126
+      }
+    ]
+  },
+  {
+    "ticker": "6213",
+    "name": "聯茂",
+    "etf_count": 3,
+    "max_weight": 1.5617,
+    "total_capital": 40.3,
+    "total_shares": 10280612,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.6562,
+        "capital_yi": 3.2,
+        "shares": 816327
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.5617,
+        "capital_yi": 6.1,
+        "shares": 1556122
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.53,
+        "capital_yi": 31.0,
+        "shares": 7908163
+      }
+    ]
+  },
+  {
+    "ticker": "2412",
+    "name": "中華電",
+    "etf_count": 3,
+    "max_weight": 6.67,
+    "total_capital": 461.1,
+    "total_shares": 272035398,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.7561,
+        "capital_yi": 27.5,
+        "shares": 16224189
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.75,
+        "capital_yi": 115.6,
+        "shares": 68200590
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 6.67,
+        "capital_yi": 318.0,
+        "shares": 187610619
+      }
+    ]
+  },
+  {
+    "ticker": "2884",
+    "name": "玉山金",
+    "etf_count": 3,
+    "max_weight": 2.25,
+    "total_capital": 261.3,
+    "total_shares": 706216216,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.6837,
+        "capital_yi": 24.8,
+        "shares": 67027027
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.68,
+        "capital_yi": 104.8,
+        "shares": 283243243
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 2.25,
+        "capital_yi": 131.7,
+        "shares": 355945946
+      }
+    ]
+  },
+  {
+    "ticker": "2892",
+    "name": "第一金",
+    "etf_count": 3,
+    "max_weight": 2.31,
+    "total_capital": 190.2,
+    "total_shares": 582542114,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.425,
+        "capital_yi": 15.4,
+        "shares": 47166922
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.42,
+        "capital_yi": 64.7,
+        "shares": 198162328
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.31,
+        "capital_yi": 110.1,
+        "shares": 337212864
+      }
+    ]
+  },
+  {
+    "ticker": "6505",
+    "name": "台塑化",
+    "etf_count": 3,
+    "max_weight": 1.38,
+    "total_capital": 99.9,
+    "total_shares": 133199999,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.1024,
+        "capital_yi": 3.7,
+        "shares": 4933333
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.1,
+        "capital_yi": 15.4,
+        "shares": 20533333
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.38,
+        "capital_yi": 80.8,
+        "shares": 107733333
       }
     ]
   },
@@ -3134,128 +2796,24 @@
     "name": "和碩",
     "etf_count": 2,
     "max_weight": 2.5046,
-    "total_capital": 205.0,
-    "total_shares": 243179122,
+    "total_capital": 203.8,
+    "total_shares": 245246691,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 1.54,
-        "capital_yi": 90.2,
-        "shares": 106998814
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 2.5046,
         "capital_yi": 114.8,
-        "shares": 136180308
-      }
-    ]
-  },
-  {
-    "ticker": "2449",
-    "name": "京元電子",
-    "etf_count": 2,
-    "max_weight": 1.31,
-    "total_capital": 88.8,
-    "total_shares": 52235294,
-    "etfs": [
+        "shares": 138146811
+      },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 1.31,
-        "capital_yi": 76.7,
-        "shares": 45117647
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.57,
-        "capital_yi": 12.1,
-        "shares": 7117647
-      }
-    ]
-  },
-  {
-    "ticker": "6239",
-    "name": "力成",
-    "etf_count": 2,
-    "max_weight": 2.078,
-    "total_capital": 64.3,
-    "total_shares": 32806122,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.96,
-        "capital_yi": 56.2,
-        "shares": 28673469
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 2.078,
-        "capital_yi": 8.1,
-        "shares": 4132653
-      }
-    ]
-  },
-  {
-    "ticker": "6285",
-    "name": "啟碁",
-    "etf_count": 2,
-    "max_weight": 1.9745,
-    "total_capital": 63.9,
-    "total_shares": 22862254,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.96,
-        "capital_yi": 56.2,
-        "shares": 20107335
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.9745,
-        "capital_yi": 7.7,
-        "shares": 2754919
-      }
-    ]
-  },
-  {
-    "ticker": "2356",
-    "name": "英業達",
-    "etf_count": 2,
-    "max_weight": 1.12,
-    "total_capital": 107.9,
-    "total_shares": 264785276,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.93,
-        "capital_yi": 54.5,
-        "shares": 133742331
-      },
-      {
-        "etf_ticker": "00878",
-        "etf_name": "國泰永續高股息",
-        "color": "#a78bfa",
-        "weight": 1.12,
-        "capital_yi": 53.4,
-        "shares": 131042945
+        "weight": 1.52,
+        "capital_yi": 89.0,
+        "shares": 107099880
       }
     ]
   },
@@ -3264,50 +2822,76 @@
     "name": "聯強",
     "etf_count": 2,
     "max_weight": 1.1259,
-    "total_capital": 101.4,
-    "total_shares": 137212450,
+    "total_capital": 100.8,
+    "total_shares": 137704918,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.85,
-        "capital_yi": 49.8,
-        "shares": 67388363
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 1.1259,
         "capital_yi": 51.6,
-        "shares": 69824087
-      }
-    ]
-  },
-  {
-    "ticker": "2377",
-    "name": "微星",
-    "etf_count": 2,
-    "max_weight": 0.7937,
-    "total_capital": 47.0,
-    "total_shares": 35606061,
-    "etfs": [
+        "shares": 70491803
+      },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 0.75,
-        "capital_yi": 43.9,
-        "shares": 33257576
+        "weight": 0.84,
+        "capital_yi": 49.2,
+        "shares": 67213115
+      }
+    ]
+  },
+  {
+    "ticker": "2451",
+    "name": "創見",
+    "etf_count": 2,
+    "max_weight": 1.0868,
+    "total_capital": 51.9,
+    "total_shares": 17804459,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 1.04,
+        "capital_yi": 47.7,
+        "shares": 16363636
       },
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.7937,
-        "capital_yi": 3.1,
-        "shares": 2348485
+        "weight": 1.0868,
+        "capital_yi": 4.2,
+        "shares": 1440823
+      }
+    ]
+  },
+  {
+    "ticker": "2855",
+    "name": "統一證",
+    "etf_count": 2,
+    "max_weight": 1.0203,
+    "total_capital": 46.8,
+    "total_shares": 99047619.0,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 1.0203,
+        "capital_yi": 46.8,
+        "shares": 99047619
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.001,
+        "capital_yi": 0.0,
+        "shares": 0.0
       }
     ]
   },
@@ -3316,154 +2900,24 @@
     "name": "可成",
     "etf_count": 2,
     "max_weight": 0.9097,
-    "total_capital": 83.3,
-    "total_shares": 43049096,
+    "total_capital": 85.0,
+    "total_shares": 44736842,
     "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.71,
-        "capital_yi": 41.6,
-        "shares": 21498708
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 0.9097,
         "capital_yi": 41.7,
-        "shares": 21550388
-      }
-    ]
-  },
-  {
-    "ticker": "2385",
-    "name": "群光",
-    "etf_count": 2,
-    "max_weight": 0.6275,
-    "total_capital": 56.3,
-    "total_shares": 58402490,
-    "etfs": [
+        "shares": 21947368
+      },
       {
         "etf_ticker": "0056",
         "etf_name": "元大高股息",
         "color": "#4adfb8",
-        "weight": 0.47,
-        "capital_yi": 27.5,
-        "shares": 28526971
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 0.6275,
-        "capital_yi": 28.8,
-        "shares": 29875519
-      }
-    ]
-  },
-  {
-    "ticker": "2105",
-    "name": "正新",
-    "etf_count": 2,
-    "max_weight": 0.8214,
-    "total_capital": 45.9,
-    "total_shares": 164516129,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.14,
-        "capital_yi": 8.2,
-        "shares": 29390681
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 0.8214,
-        "capital_yi": 37.7,
-        "shares": 135125448
-      }
-    ]
-  },
-  {
-    "ticker": "3529",
-    "name": "力旺",
-    "etf_count": 2,
-    "max_weight": 2.943,
-    "total_capital": 9.9,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 2.943,
-        "capital_yi": 9.9,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.0102,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "2313",
-    "name": "華通",
-    "etf_count": 2,
-    "max_weight": 1.976,
-    "total_capital": 7.5,
-    "total_shares": 4143646,
-    "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 1.976,
-        "capital_yi": 6.7,
-        "shares": 3701657
-      },
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.04,
-        "capital_yi": 0.8,
-        "shares": 441989
-      }
-    ]
-  },
-  {
-    "ticker": "3293",
-    "name": "鈊象",
-    "etf_count": 2,
-    "max_weight": 0.3614,
-    "total_capital": 17.7,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.324,
-        "capital_yi": 1.1,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 0.3614,
-        "capital_yi": 16.6,
-        "shares": 0.0
+        "weight": 0.74,
+        "capital_yi": 43.3,
+        "shares": 22789474
       }
     ]
   },
@@ -3473,23 +2927,49 @@
     "etf_count": 2,
     "max_weight": 0.822,
     "total_capital": 38.5,
-    "total_shares": 12919463,
+    "total_shares": 13253012,
     "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.244,
-        "capital_yi": 0.8,
-        "shares": 268456
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 0.822,
         "capital_yi": 37.7,
-        "shares": 12651007
+        "shares": 12977625
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.238,
+        "capital_yi": 0.8,
+        "shares": 275387
+      }
+    ]
+  },
+  {
+    "ticker": "2105",
+    "name": "正新",
+    "etf_count": 2,
+    "max_weight": 0.8214,
+    "total_capital": 40.0,
+    "total_shares": 144404332,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 0.8214,
+        "capital_yi": 37.7,
+        "shares": 136101083
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.04,
+        "capital_yi": 2.3,
+        "shares": 8303249
       }
     ]
   },
@@ -3499,23 +2979,413 @@
     "etf_count": 2,
     "max_weight": 0.6465,
     "total_capital": 30.3,
-    "total_shares": 79527559,
+    "total_shares": 80585106,
     "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.198,
-        "capital_yi": 0.7,
-        "shares": 1837270
-      },
       {
         "etf_ticker": "00919",
         "etf_name": "群益台灣精選高息",
         "color": "#f472b6",
         "weight": 0.6465,
         "capital_yi": 29.6,
-        "shares": 77690289
+        "shares": 78723404
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.195,
+        "capital_yi": 0.7,
+        "shares": 1861702
+      }
+    ]
+  },
+  {
+    "ticker": "2385",
+    "name": "群光",
+    "etf_count": 2,
+    "max_weight": 0.6275,
+    "total_capital": 55.7,
+    "total_shares": 58081335,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 0.6275,
+        "capital_yi": 28.8,
+        "shares": 30031283
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.46,
+        "capital_yi": 26.9,
+        "shares": 28050052
+      }
+    ]
+  },
+  {
+    "ticker": "1319",
+    "name": "東陽",
+    "etf_count": 2,
+    "max_weight": 0.4399,
+    "total_capital": 20.8,
+    "total_shares": 27332457,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 0.4399,
+        "capital_yi": 20.2,
+        "shares": 26544021
+      },
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.03,
+        "capital_yi": 0.6,
+        "shares": 788436
+      }
+    ]
+  },
+  {
+    "ticker": "3293",
+    "name": "鈊象",
+    "etf_count": 2,
+    "max_weight": 0.3614,
+    "total_capital": 17.6,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00919",
+        "etf_name": "群益台灣精選高息",
+        "color": "#f472b6",
+        "weight": 0.3614,
+        "capital_yi": 16.6,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.311,
+        "capital_yi": 1.0,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "2449",
+    "name": "京元電子",
+    "etf_count": 2,
+    "max_weight": 1.39,
+    "total_capital": 93.1,
+    "total_shares": 57292308,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.55,
+        "capital_yi": 11.7,
+        "shares": 7200000
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.39,
+        "capital_yi": 81.4,
+        "shares": 50092308
+      }
+    ]
+  },
+  {
+    "ticker": "6510",
+    "name": "精測",
+    "etf_count": 2,
+    "max_weight": 0.3402,
+    "total_capital": 8.5,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.34,
+        "capital_yi": 7.2,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.3402,
+        "capital_yi": 1.3,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "3264",
+    "name": "欣銓",
+    "etf_count": 2,
+    "max_weight": 0.8296,
+    "total_capital": 8.0,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.19,
+        "capital_yi": 4.0,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.8296,
+        "capital_yi": 4.0,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "2313",
+    "name": "華通",
+    "etf_count": 2,
+    "max_weight": 2.183,
+    "total_capital": 8.2,
+    "total_shares": 4795321,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.04,
+        "capital_yi": 0.8,
+        "shares": 467836
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 2.183,
+        "capital_yi": 7.4,
+        "shares": 4327485
+      }
+    ]
+  },
+  {
+    "ticker": "3661",
+    "name": "世芯-KY",
+    "etf_count": 2,
+    "max_weight": 4.1992,
+    "total_capital": 21.8,
+    "total_shares": 519047,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 4.1992,
+        "capital_yi": 20.4,
+        "shares": 485714
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.359,
+        "capital_yi": 1.4,
+        "shares": 33333
+      }
+    ]
+  },
+  {
+    "ticker": "3491",
+    "name": "昇達科",
+    "etf_count": 2,
+    "max_weight": 5.4376,
+    "total_capital": 33.7,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 2.5781,
+        "capital_yi": 12.5,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 5.4376,
+        "capital_yi": 21.2,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "3189",
+    "name": "景碩",
+    "etf_count": 2,
+    "max_weight": 3.643,
+    "total_capital": 18.7,
+    "total_shares": 5275036,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.3264,
+        "capital_yi": 6.4,
+        "shares": 1805360
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 3.643,
+        "capital_yi": 12.3,
+        "shares": 3469676
+      }
+    ]
+  },
+  {
+    "ticker": "2404",
+    "name": "漢唐",
+    "etf_count": 2,
+    "max_weight": 0.9212,
+    "total_capital": 5.4,
+    "total_shares": 600667,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.9212,
+        "capital_yi": 4.5,
+        "shares": 500556
+      },
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.277,
+        "capital_yi": 0.9,
+        "shares": 100111
+      }
+    ]
+  },
+  {
+    "ticker": "6139",
+    "name": "亞翔",
+    "etf_count": 2,
+    "max_weight": 6.2742,
+    "total_capital": 27.2,
+    "total_shares": 4705882,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.5779,
+        "capital_yi": 2.8,
+        "shares": 484429
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 6.2742,
+        "capital_yi": 24.4,
+        "shares": 4221453
+      }
+    ]
+  },
+  {
+    "ticker": "8299",
+    "name": "群聯",
+    "etf_count": 2,
+    "max_weight": 2.8,
+    "total_capital": 135.7,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.4567,
+        "capital_yi": 2.2,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 2.8,
+        "capital_yi": 133.5,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "2351",
+    "name": "順德",
+    "etf_count": 2,
+    "max_weight": 0.3154,
+    "total_capital": 2.7,
+    "total_shares": 2559242,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.3154,
+        "capital_yi": 1.5,
+        "shares": 1421801
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.3094,
+        "capital_yi": 1.2,
+        "shares": 1137441
+      }
+    ]
+  },
+  {
+    "ticker": "3529",
+    "name": "力旺",
+    "etf_count": 2,
+    "max_weight": 2.917,
+    "total_capital": 9.8,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 2.917,
+        "capital_yi": 9.8,
+        "shares": 0.0
+      },
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.0096,
+        "capital_yi": 0.0,
+        "shares": 0.0
       }
     ]
   },
@@ -3523,8 +3393,8 @@
     "ticker": "5347",
     "name": "世界",
     "etf_count": 2,
-    "max_weight": 1.67,
-    "total_capital": 79.6,
+    "max_weight": 1.65,
+    "total_capital": 78.7,
     "total_shares": 0.0,
     "etfs": [
       {
@@ -3539,725 +3409,243 @@
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 1.67,
-        "capital_yi": 79.6,
+        "weight": 1.65,
+        "capital_yi": 78.7,
         "shares": 0.0
       }
     ]
   },
   {
-    "ticker": "2855",
-    "name": "統一證",
+    "ticker": "2360",
+    "name": "致茂",
     "etf_count": 2,
-    "max_weight": 1.0203,
-    "total_capital": 46.8,
-    "total_shares": 97703549.0,
-    "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.001,
-        "capital_yi": 0.0,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 1.0203,
-        "capital_yi": 46.8,
-        "shares": 97703549
-      }
-    ]
-  },
-  {
-    "ticker": "6510",
-    "name": "精測",
-    "etf_count": 2,
-    "max_weight": 0.589,
-    "total_capital": 9.9,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.36,
-        "capital_yi": 7.6,
-        "shares": 0.0
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 0.589,
-        "capital_yi": 2.3,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "1319",
-    "name": "東陽",
-    "etf_count": 2,
-    "max_weight": 0.4399,
-    "total_capital": 20.8,
-    "total_shares": 26804124,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.03,
-        "capital_yi": 0.6,
-        "shares": 773196
-      },
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 0.4399,
-        "capital_yi": 20.2,
-        "shares": 26030928
-      }
-    ]
-  },
-  {
-    "ticker": "2451",
-    "name": "創見",
-    "etf_count": 2,
-    "max_weight": 1.0918,
-    "total_capital": 51.9,
-    "total_shares": 18052174,
-    "etfs": [
-      {
-        "etf_ticker": "00919",
-        "etf_name": "群益台灣精選高息",
-        "color": "#f472b6",
-        "weight": 1.04,
-        "capital_yi": 47.7,
-        "shares": 16591304
-      },
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.0918,
-        "capital_yi": 4.2,
-        "shares": 1460870
-      }
-    ]
-  },
-  {
-    "ticker": "202701WTXF7F",
-    "name": "台股指數期貨",
-    "etf_count": 1,
-    "max_weight": 0.4351,
-    "total_capital": 15.8,
-    "total_shares": 0.0,
+    "max_weight": 0.3841,
+    "total_capital": 72.6,
+    "total_shares": 8344827,
     "etfs": [
       {
         "etf_ticker": "006208",
         "etf_name": "富邦台50",
         "color": "#60a5fa",
-        "weight": 0.4351,
-        "capital_yi": 15.8,
-        "shares": 0.0
+        "weight": 0.3841,
+        "capital_yi": 14.0,
+        "shares": 1609195
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.38,
+        "capital_yi": 58.6,
+        "shares": 6735632
       }
     ]
   },
   {
-    "ticker": "1815",
-    "name": "富喬",
-    "etf_count": 1,
-    "max_weight": 3.205,
-    "total_capital": 15.6,
-    "total_shares": 0.0,
+    "ticker": "5880",
+    "name": "合庫金",
+    "etf_count": 2,
+    "max_weight": 0.31,
+    "total_capital": 58.9,
+    "total_shares": 240408163,
     "etfs": [
       {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 3.205,
-        "capital_yi": 15.6,
-        "shares": 0.0
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.3064,
+        "capital_yi": 11.1,
+        "shares": 45306122
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.31,
+        "capital_yi": 47.8,
+        "shares": 195102041
       }
     ]
   },
   {
-    "ticker": "1560",
-    "name": "中砂",
-    "etf_count": 1,
-    "max_weight": 1.8001,
-    "total_capital": 8.7,
-    "total_shares": 1438017,
+    "ticker": "1301",
+    "name": "台塑",
+    "etf_count": 2,
+    "max_weight": 0.284,
+    "total_capital": 53.5,
+    "total_shares": 91924399,
     "etfs": [
       {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.8001,
-        "capital_yi": 8.7,
-        "shares": 1438017
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.284,
+        "capital_yi": 10.3,
+        "shares": 17697595
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.28,
+        "capital_yi": 43.2,
+        "shares": 74226804
       }
     ]
   },
   {
-    "ticker": "3026",
-    "name": "禾伸堂",
-    "etf_count": 1,
-    "max_weight": 1.469,
-    "total_capital": 7.1,
-    "total_shares": 2119403,
+    "ticker": "7769",
+    "name": "鴻勁",
+    "etf_count": 2,
+    "max_weight": 0.1627,
+    "total_capital": 30.6,
+    "total_shares": 1251534,
     "etfs": [
       {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.469,
-        "capital_yi": 7.1,
-        "shares": 2119403
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.1627,
+        "capital_yi": 5.9,
+        "shares": 241309
+      },
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.16,
+        "capital_yi": 24.7,
+        "shares": 1010225
       }
     ]
   },
   {
-    "ticker": "3081",
-    "name": "聯亞",
-    "etf_count": 1,
-    "max_weight": 1.1488,
-    "total_capital": 5.6,
-    "total_shares": 0.0,
+    "ticker": "6239",
+    "name": "力成",
+    "etf_count": 2,
+    "max_weight": 2.0539,
+    "total_capital": 63.6,
+    "total_shares": 34101876,
     "etfs": [
       {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 1.1488,
-        "capital_yi": 5.6,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "8021",
-    "name": "尖點",
-    "etf_count": 1,
-    "max_weight": 0.9736,
-    "total_capital": 4.7,
-    "total_shares": 2206573,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.9736,
-        "capital_yi": 4.7,
-        "shares": 2206573
-      }
-    ]
-  },
-  {
-    "ticker": "8210",
-    "name": "勤誠",
-    "etf_count": 1,
-    "max_weight": 0.5417,
-    "total_capital": 2.6,
-    "total_shares": 592255,
-    "etfs": [
-      {
-        "etf_ticker": "00992A",
-        "etf_name": "主動群益科技創新",
-        "color": "#818cf8",
-        "weight": 0.5417,
-        "capital_yi": 2.6,
-        "shares": 592255
-      }
-    ]
-  },
-  {
-    "ticker": "2027",
-    "name": "大成鋼",
-    "etf_count": 1,
-    "max_weight": 0.77,
-    "total_capital": 45.1,
-    "total_shares": 95449735,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.77,
-        "capital_yi": 45.1,
-        "shares": 95449735
-      }
-    ]
-  },
-  {
-    "ticker": "2324",
-    "name": "仁寶",
-    "etf_count": 1,
-    "max_weight": 0.77,
-    "total_capital": 45.1,
-    "total_shares": 174806202,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.77,
-        "capital_yi": 45.1,
-        "shares": 174806202
-      }
-    ]
-  },
-  {
-    "ticker": "1102",
-    "name": "亞泥",
-    "etf_count": 1,
-    "max_weight": 0.71,
-    "total_capital": 41.6,
-    "total_shares": 129595016,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.71,
-        "capital_yi": 41.6,
-        "shares": 129595016
-      }
-    ]
-  },
-  {
-    "ticker": "2353",
-    "name": "宏碁",
-    "etf_count": 1,
-    "max_weight": 0.6,
-    "total_capital": 35.1,
-    "total_shares": 121663778,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.6,
-        "capital_yi": 35.1,
-        "shares": 121663778
-      }
-    ]
-  },
-  {
-    "ticker": "3706",
-    "name": "神達",
-    "etf_count": 1,
-    "max_weight": 0.6,
-    "total_capital": 35.1,
-    "total_shares": 48547718,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.6,
-        "capital_yi": 35.1,
-        "shares": 48547718
-      }
-    ]
-  },
-  {
-    "ticker": "3005",
-    "name": "神基",
-    "etf_count": 1,
-    "max_weight": 0.54,
-    "total_capital": 31.6,
-    "total_shares": 25901639,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.54,
-        "capital_yi": 31.6,
-        "shares": 25901639
-      }
-    ]
-  },
-  {
-    "ticker": "3023",
-    "name": "信邦",
-    "etf_count": 1,
-    "max_weight": 0.53,
-    "total_capital": 31.0,
-    "total_shares": 10231023,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.53,
-        "capital_yi": 31.0,
-        "shares": 10231023
-      }
-    ]
-  },
-  {
-    "ticker": "5269",
-    "name": "祥碩",
-    "etf_count": 1,
-    "max_weight": 0.53,
-    "total_capital": 31.0,
-    "total_shares": 2254545,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.53,
-        "capital_yi": 31.0,
-        "shares": 2254545
-      }
-    ]
-  },
-  {
-    "ticker": "1513",
-    "name": "中興電",
-    "etf_count": 1,
-    "max_weight": 0.47,
-    "total_capital": 27.5,
-    "total_shares": 19642857,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.47,
-        "capital_yi": 27.5,
-        "shares": 19642857
-      }
-    ]
-  },
-  {
-    "ticker": "9904",
-    "name": "寶成",
-    "etf_count": 1,
-    "max_weight": 0.39,
-    "total_capital": 22.8,
-    "total_shares": 94214876,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.39,
-        "capital_yi": 22.8,
-        "shares": 94214876
-      }
-    ]
-  },
-  {
-    "ticker": "2645",
-    "name": "長榮航太",
-    "etf_count": 1,
-    "max_weight": 0.35,
-    "total_capital": 20.5,
-    "total_shares": 11549296,
-    "etfs": [
-      {
-        "etf_ticker": "0056",
-        "etf_name": "元大高股息",
-        "color": "#4adfb8",
-        "weight": 0.35,
-        "capital_yi": 20.5,
-        "shares": 11549296
-      }
-    ]
-  },
-  {
-    "ticker": "1476",
-    "name": "儒鴻",
-    "etf_count": 1,
-    "max_weight": 0.219,
-    "total_capital": 0.7,
-    "total_shares": 176545,
-    "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 0.219,
-        "capital_yi": 0.7,
-        "shares": 176545
-      }
-    ]
-  },
-  {
-    "ticker": "WTX202701",
-    "name": "116/01台股期貨",
-    "etf_count": 1,
-    "max_weight": 2.36,
-    "total_capital": 8.0,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00991A",
-        "etf_name": "主動復華未來50",
-        "color": "#facc15",
-        "weight": 2.36,
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 2.0539,
         "capital_yi": 8.0,
-        "shares": 0.0
+        "shares": 4289544
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.95,
+        "capital_yi": 55.6,
+        "shares": 29812332
       }
     ]
   },
   {
-    "ticker": "TX:2027-01:B",
-    "name": "台指期貨",
-    "etf_count": 1,
-    "max_weight": 5.05,
-    "total_capital": 107.1,
-    "total_shares": 0.0,
+    "ticker": "6285",
+    "name": "啟碁",
+    "etf_count": 2,
+    "max_weight": 1.9018,
+    "total_capital": 62.4,
+    "total_shares": 22127659,
     "etfs": [
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 5.05,
-        "capital_yi": 107.1,
-        "shares": 0.0
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.9018,
+        "capital_yi": 7.4,
+        "shares": 2624113
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.94,
+        "capital_yi": 55.0,
+        "shares": 19503546
       }
     ]
   },
   {
-    "ticker": "6805",
-    "name": "富世達",
-    "etf_count": 1,
-    "max_weight": 0.93,
-    "total_capital": 19.7,
-    "total_shares": 1601626,
+    "ticker": "2377",
+    "name": "微星",
+    "etf_count": 2,
+    "max_weight": 0.7711,
+    "total_capital": 46.3,
+    "total_shares": 36031128,
     "etfs": [
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.93,
-        "capital_yi": 19.7,
-        "shares": 1601626
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 0.7711,
+        "capital_yi": 3.0,
+        "shares": 2334630
+      },
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.74,
+        "capital_yi": 43.3,
+        "shares": 33696498
       }
     ]
   },
   {
-    "ticker": "3533",
-    "name": "嘉澤",
-    "etf_count": 1,
-    "max_weight": 0.52,
-    "total_capital": 11.0,
-    "total_shares": 606061,
+    "ticker": "5876",
+    "name": "上海商銀",
+    "etf_count": 2,
+    "max_weight": 1.86,
+    "total_capital": 181.2,
+    "total_shares": 362762763,
     "etfs": [
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.52,
-        "capital_yi": 11.0,
-        "shares": 606061
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 1.58,
+        "capital_yi": 92.5,
+        "shares": 185185185
+      },
+      {
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 1.86,
+        "capital_yi": 88.7,
+        "shares": 177577578
       }
     ]
   },
   {
-    "ticker": "6271",
-    "name": "同欣電",
-    "etf_count": 1,
-    "max_weight": 0.36,
-    "total_capital": 7.6,
-    "total_shares": 3478261,
+    "ticker": "2356",
+    "name": "英業達",
+    "etf_count": 2,
+    "max_weight": 1.11,
+    "total_capital": 106.8,
+    "total_shares": 268341709,
     "etfs": [
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.36,
-        "capital_yi": 7.6,
-        "shares": 3478261
-      }
-    ]
-  },
-  {
-    "ticker": "6278",
-    "name": "台表科",
-    "etf_count": 1,
-    "max_weight": 0.17,
-    "total_capital": 3.6,
-    "total_shares": 2080925,
-    "etfs": [
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.92,
+        "capital_yi": 53.9,
+        "shares": 135427136
+      },
       {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.17,
-        "capital_yi": 3.6,
-        "shares": 2080925
-      }
-    ]
-  },
-  {
-    "ticker": "6191",
-    "name": "精成科",
-    "etf_count": 1,
-    "max_weight": 0.13,
-    "total_capital": 2.8,
-    "total_shares": 3728362,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.13,
-        "capital_yi": 2.8,
-        "shares": 3728362
-      }
-    ]
-  },
-  {
-    "ticker": "1590",
-    "name": "亞德客-KY",
-    "etf_count": 1,
-    "max_weight": 0.09,
-    "total_capital": 1.9,
-    "total_shares": 183575,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.09,
-        "capital_yi": 1.9,
-        "shares": 183575
-      }
-    ]
-  },
-  {
-    "ticker": "6515",
-    "name": "穎崴",
-    "etf_count": 1,
-    "max_weight": 0.08,
-    "total_capital": 1.7,
-    "total_shares": 57530,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.08,
-        "capital_yi": 1.7,
-        "shares": 57530
-      }
-    ]
-  },
-  {
-    "ticker": "2049",
-    "name": "上銀",
-    "etf_count": 1,
-    "max_weight": 0.06,
-    "total_capital": 1.3,
-    "total_shares": 316302,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.06,
-        "capital_yi": 1.3,
-        "shares": 316302
-      }
-    ]
-  },
-  {
-    "ticker": "4979",
-    "name": "華星光",
-    "etf_count": 1,
-    "max_weight": 0.05,
-    "total_capital": 1.1,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.05,
-        "capital_yi": 1.1,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "3596",
-    "name": "智易",
-    "etf_count": 1,
-    "max_weight": 0.04,
-    "total_capital": 0.8,
-    "total_shares": 422164,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.04,
-        "capital_yi": 0.8,
-        "shares": 422164
-      }
-    ]
-  },
-  {
-    "ticker": "2002",
-    "name": "中鋼",
-    "etf_count": 1,
-    "max_weight": 0.04,
-    "total_capital": 0.8,
-    "total_shares": 4597701,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.04,
-        "capital_yi": 0.8,
-        "shares": 4597701
-      }
-    ]
-  },
-  {
-    "ticker": "6187",
-    "name": "萬潤",
-    "etf_count": 1,
-    "max_weight": 0.03,
-    "total_capital": 0.6,
-    "total_shares": 0.0,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.03,
-        "capital_yi": 0.6,
-        "shares": 0.0
-      }
-    ]
-  },
-  {
-    "ticker": "4551",
-    "name": "智伸科",
-    "etf_count": 1,
-    "max_weight": 0.01,
-    "total_capital": 0.2,
-    "total_shares": 152091,
-    "etfs": [
-      {
-        "etf_ticker": "00981A",
-        "etf_name": "主動統一台股增長",
-        "color": "#34d399",
-        "weight": 0.01,
-        "capital_yi": 0.2,
-        "shares": 152091
+        "etf_ticker": "00878",
+        "etf_name": "國泰永續高股息",
+        "color": "#a78bfa",
+        "weight": 1.11,
+        "capital_yi": 52.9,
+        "shares": 132914573
       }
     ]
   },
@@ -4267,7 +3655,7 @@
     "etf_count": 1,
     "max_weight": 1.685,
     "total_capital": 77.3,
-    "total_shares": 81368421,
+    "total_shares": 82762313,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4275,7 +3663,7 @@
         "color": "#f472b6",
         "weight": 1.685,
         "capital_yi": 77.3,
-        "shares": 81368421
+        "shares": 82762313
       }
     ]
   },
@@ -4303,7 +3691,7 @@
     "etf_count": 1,
     "max_weight": 1.1458,
     "total_capital": 52.5,
-    "total_shares": 198863636,
+    "total_shares": 197740113,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4311,7 +3699,7 @@
         "color": "#f472b6",
         "weight": 1.1458,
         "capital_yi": 52.5,
-        "shares": 198863636
+        "shares": 197740113
       }
     ]
   },
@@ -4321,7 +3709,7 @@
     "etf_count": 1,
     "max_weight": 0.8844,
     "total_capital": 40.5,
-    "total_shares": 62500000,
+    "total_shares": 61643836,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4329,7 +3717,7 @@
         "color": "#f472b6",
         "weight": 0.8844,
         "capital_yi": 40.5,
-        "shares": 62500000
+        "shares": 61643836
       }
     ]
   },
@@ -4339,7 +3727,7 @@
     "etf_count": 1,
     "max_weight": 0.6908,
     "total_capital": 31.7,
-    "total_shares": 96646341,
+    "total_shares": 96060606,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4347,7 +3735,7 @@
         "color": "#f472b6",
         "weight": 0.6908,
         "capital_yi": 31.7,
-        "shares": 96646341
+        "shares": 96060606
       }
     ]
   },
@@ -4357,7 +3745,7 @@
     "etf_count": 1,
     "max_weight": 0.6212,
     "total_capital": 28.5,
-    "total_shares": 36352041,
+    "total_shares": 36491677,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4365,7 +3753,7 @@
         "color": "#f472b6",
         "weight": 0.6212,
         "capital_yi": 28.5,
-        "shares": 36352041
+        "shares": 36491677
       }
     ]
   },
@@ -4375,7 +3763,7 @@
     "etf_count": 1,
     "max_weight": 0.5996,
     "total_capital": 27.5,
-    "total_shares": 30726257,
+    "total_shares": 31392694,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4383,7 +3771,7 @@
         "color": "#f472b6",
         "weight": 0.5996,
         "capital_yi": 27.5,
-        "shares": 30726257
+        "shares": 31392694
       }
     ]
   },
@@ -4393,7 +3781,7 @@
     "etf_count": 1,
     "max_weight": 0.5868,
     "total_capital": 26.9,
-    "total_shares": 13830334,
+    "total_shares": 13901809,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4401,7 +3789,7 @@
         "color": "#f472b6",
         "weight": 0.5868,
         "capital_yi": 26.9,
-        "shares": 13830334
+        "shares": 13901809
       }
     ]
   },
@@ -4411,7 +3799,7 @@
     "etf_count": 1,
     "max_weight": 0.5424,
     "total_capital": 24.9,
-    "total_shares": 36671576,
+    "total_shares": 37443609,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4419,7 +3807,7 @@
         "color": "#f472b6",
         "weight": 0.5424,
         "capital_yi": 24.9,
-        "shares": 36671576
+        "shares": 37443609
       }
     ]
   },
@@ -4483,7 +3871,7 @@
     "etf_count": 1,
     "max_weight": 0.4659,
     "total_capital": 21.4,
-    "total_shares": 19366516,
+    "total_shares": 18608696,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4491,7 +3879,7 @@
         "color": "#f472b6",
         "weight": 0.4659,
         "capital_yi": 21.4,
-        "shares": 19366516
+        "shares": 18608696
       }
     ]
   },
@@ -4501,7 +3889,7 @@
     "etf_count": 1,
     "max_weight": 0.4425,
     "total_capital": 20.3,
-    "total_shares": 37592593,
+    "total_shares": 37732342,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4509,7 +3897,7 @@
         "color": "#f472b6",
         "weight": 0.4425,
         "capital_yi": 20.3,
-        "shares": 37592593
+        "shares": 37732342
       }
     ]
   },
@@ -4519,7 +3907,7 @@
     "etf_count": 1,
     "max_weight": 0.4234,
     "total_capital": 19.4,
-    "total_shares": 36882129,
+    "total_shares": 37022901,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4527,7 +3915,7 @@
         "color": "#f472b6",
         "weight": 0.4234,
         "capital_yi": 19.4,
-        "shares": 36882129
+        "shares": 37022901
       }
     ]
   },
@@ -4537,7 +3925,7 @@
     "etf_count": 1,
     "max_weight": 0.4098,
     "total_capital": 18.8,
-    "total_shares": 27565982,
+    "total_shares": 27893175,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4545,7 +3933,7 @@
         "color": "#f472b6",
         "weight": 0.4098,
         "capital_yi": 18.8,
-        "shares": 27565982
+        "shares": 27893175
       }
     ]
   },
@@ -4573,7 +3961,7 @@
     "etf_count": 1,
     "max_weight": 0.322,
     "total_capital": 14.8,
-    "total_shares": 26428571,
+    "total_shares": 26287744,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4581,7 +3969,7 @@
         "color": "#f472b6",
         "weight": 0.322,
         "capital_yi": 14.8,
-        "shares": 26428571
+        "shares": 26287744
       }
     ]
   },
@@ -4591,7 +3979,7 @@
     "etf_count": 1,
     "max_weight": 0.2657,
     "total_capital": 12.2,
-    "total_shares": 28739694,
+    "total_shares": 27727273,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4599,7 +3987,7 @@
         "color": "#f472b6",
         "weight": 0.2657,
         "capital_yi": 12.2,
-        "shares": 28739694
+        "shares": 27727273
       }
     ]
   },
@@ -4609,7 +3997,7 @@
     "etf_count": 1,
     "max_weight": 0.0655,
     "total_capital": 3.0,
-    "total_shares": 3841229,
+    "total_shares": 3846154,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4617,7 +4005,7 @@
         "color": "#f472b6",
         "weight": 0.0655,
         "capital_yi": 3.0,
-        "shares": 3841229
+        "shares": 3846154
       }
     ]
   },
@@ -4627,7 +4015,7 @@
     "etf_count": 1,
     "max_weight": 0.0595,
     "total_capital": 2.7,
-    "total_shares": 2337662,
+    "total_shares": 2400000,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4635,7 +4023,7 @@
         "color": "#f472b6",
         "weight": 0.0595,
         "capital_yi": 2.7,
-        "shares": 2337662
+        "shares": 2400000
       }
     ]
   },
@@ -4645,7 +4033,7 @@
     "etf_count": 1,
     "max_weight": 0.0533,
     "total_capital": 2.4,
-    "total_shares": 5240175,
+    "total_shares": 5268935,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4653,7 +4041,7 @@
         "color": "#f472b6",
         "weight": 0.0533,
         "capital_yi": 2.4,
-        "shares": 5240175
+        "shares": 5268935
       }
     ]
   },
@@ -4663,7 +4051,7 @@
     "etf_count": 1,
     "max_weight": 0.0487,
     "total_capital": 2.2,
-    "total_shares": 6656581,
+    "total_shares": 6576981,
     "etfs": [
       {
         "etf_ticker": "00919",
@@ -4671,7 +4059,439 @@
         "color": "#f472b6",
         "weight": 0.0487,
         "capital_yi": 2.2,
-        "shares": 6656581
+        "shares": 6576981
+      }
+    ]
+  },
+  {
+    "ticker": "TX:2027-01:B",
+    "name": "台指期貨",
+    "etf_count": 1,
+    "max_weight": 4.98,
+    "total_capital": 105.6,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 4.98,
+        "capital_yi": 105.6,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "6805",
+    "name": "富世達",
+    "etf_count": 1,
+    "max_weight": 0.96,
+    "total_capital": 20.4,
+    "total_shares": 1813333,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.96,
+        "capital_yi": 20.4,
+        "shares": 1813333
+      }
+    ]
+  },
+  {
+    "ticker": "3533",
+    "name": "嘉澤",
+    "etf_count": 1,
+    "max_weight": 0.5,
+    "total_capital": 10.6,
+    "total_shares": 597183,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.5,
+        "capital_yi": 10.6,
+        "shares": 597183
+      }
+    ]
+  },
+  {
+    "ticker": "6271",
+    "name": "同欣電",
+    "etf_count": 1,
+    "max_weight": 0.34,
+    "total_capital": 7.2,
+    "total_shares": 3520782,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.34,
+        "capital_yi": 7.2,
+        "shares": 3520782
+      }
+    ]
+  },
+  {
+    "ticker": "6278",
+    "name": "台表科",
+    "etf_count": 1,
+    "max_weight": 0.16,
+    "total_capital": 3.4,
+    "total_shares": 2111801,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.16,
+        "capital_yi": 3.4,
+        "shares": 2111801
+      }
+    ]
+  },
+  {
+    "ticker": "6191",
+    "name": "精成科",
+    "etf_count": 1,
+    "max_weight": 0.12,
+    "total_capital": 2.5,
+    "total_shares": 3419973,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.12,
+        "capital_yi": 2.5,
+        "shares": 3419973
+      }
+    ]
+  },
+  {
+    "ticker": "1590",
+    "name": "亞德客-KY",
+    "etf_count": 1,
+    "max_weight": 0.09,
+    "total_capital": 1.9,
+    "total_shares": 189055,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.09,
+        "capital_yi": 1.9,
+        "shares": 189055
+      }
+    ]
+  },
+  {
+    "ticker": "6515",
+    "name": "穎崴",
+    "etf_count": 1,
+    "max_weight": 0.08,
+    "total_capital": 1.7,
+    "total_shares": 63790,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.08,
+        "capital_yi": 1.7,
+        "shares": 63790
+      }
+    ]
+  },
+  {
+    "ticker": "2049",
+    "name": "上銀",
+    "etf_count": 1,
+    "max_weight": 0.06,
+    "total_capital": 1.3,
+    "total_shares": 343008,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.06,
+        "capital_yi": 1.3,
+        "shares": 343008
+      }
+    ]
+  },
+  {
+    "ticker": "4979",
+    "name": "華星光",
+    "etf_count": 1,
+    "max_weight": 0.05,
+    "total_capital": 1.1,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.05,
+        "capital_yi": 1.1,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "3596",
+    "name": "智易",
+    "etf_count": 1,
+    "max_weight": 0.04,
+    "total_capital": 0.8,
+    "total_shares": 384615,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.04,
+        "capital_yi": 0.8,
+        "shares": 384615
+      }
+    ]
+  },
+  {
+    "ticker": "2002",
+    "name": "中鋼",
+    "etf_count": 1,
+    "max_weight": 0.04,
+    "total_capital": 0.8,
+    "total_shares": 4610951,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.04,
+        "capital_yi": 0.8,
+        "shares": 4610951
+      }
+    ]
+  },
+  {
+    "ticker": "6187",
+    "name": "萬潤",
+    "etf_count": 1,
+    "max_weight": 0.03,
+    "total_capital": 0.6,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.03,
+        "capital_yi": 0.6,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "4551",
+    "name": "智伸科",
+    "etf_count": 1,
+    "max_weight": 0.01,
+    "total_capital": 0.2,
+    "total_shares": 161943,
+    "etfs": [
+      {
+        "etf_ticker": "00981A",
+        "etf_name": "主動統一台股增長",
+        "color": "#34d399",
+        "weight": 0.01,
+        "capital_yi": 0.2,
+        "shares": 161943
+      }
+    ]
+  },
+  {
+    "ticker": "1815",
+    "name": "富喬",
+    "etf_count": 1,
+    "max_weight": 3.0505,
+    "total_capital": 14.8,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 3.0505,
+        "capital_yi": 14.8,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "1560",
+    "name": "中砂",
+    "etf_count": 1,
+    "max_weight": 1.7499,
+    "total_capital": 8.5,
+    "total_shares": 1486014,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.7499,
+        "capital_yi": 8.5,
+        "shares": 1486014
+      }
+    ]
+  },
+  {
+    "ticker": "3026",
+    "name": "禾伸堂",
+    "etf_count": 1,
+    "max_weight": 1.48,
+    "total_capital": 7.2,
+    "total_shares": 2388060,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.48,
+        "capital_yi": 7.2,
+        "shares": 2388060
+      }
+    ]
+  },
+  {
+    "ticker": "3081",
+    "name": "聯亞",
+    "etf_count": 1,
+    "max_weight": 1.065,
+    "total_capital": 5.2,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 1.065,
+        "capital_yi": 5.2,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "8021",
+    "name": "尖點",
+    "etf_count": 1,
+    "max_weight": 0.9694,
+    "total_capital": 4.7,
+    "total_shares": 2447917,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.9694,
+        "capital_yi": 4.7,
+        "shares": 2447917
+      }
+    ]
+  },
+  {
+    "ticker": "8210",
+    "name": "勤誠",
+    "etf_count": 1,
+    "max_weight": 0.5357,
+    "total_capital": 2.6,
+    "total_shares": 619048,
+    "etfs": [
+      {
+        "etf_ticker": "00992A",
+        "etf_name": "主動群益科技創新",
+        "color": "#818cf8",
+        "weight": 0.5357,
+        "capital_yi": 2.6,
+        "shares": 619048
+      }
+    ]
+  },
+  {
+    "ticker": "1476",
+    "name": "儒鴻",
+    "etf_count": 1,
+    "max_weight": 0.213,
+    "total_capital": 0.7,
+    "total_shares": 181113,
+    "etfs": [
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 0.213,
+        "capital_yi": 0.7,
+        "shares": 181113
+      }
+    ]
+  },
+  {
+    "ticker": "WTX202701",
+    "name": "116/01台股期貨",
+    "etf_count": 1,
+    "max_weight": 2.34,
+    "total_capital": 7.9,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "00991A",
+        "etf_name": "主動復華未來50",
+        "color": "#facc15",
+        "weight": 2.34,
+        "capital_yi": 7.9,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "202701WTXF7F",
+    "name": "台股指數期貨",
+    "etf_count": 1,
+    "max_weight": 0.4353,
+    "total_capital": 15.8,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "006208",
+        "etf_name": "富邦台50",
+        "color": "#60a5fa",
+        "weight": 0.4353,
+        "capital_yi": 15.8,
+        "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "202701NYF",
+    "name": "台灣50ETF股票期貨",
+    "etf_count": 1,
+    "max_weight": 0.06,
+    "total_capital": 9.2,
+    "total_shares": 0.0,
+    "etfs": [
+      {
+        "etf_ticker": "0050",
+        "etf_name": "元大台灣50",
+        "color": "#4a9eff",
+        "weight": 0.06,
+        "capital_yi": 9.2,
+        "shares": 0.0
       }
     ]
   },
@@ -4679,16 +4499,16 @@
     "ticker": "3105",
     "name": "穩懋",
     "etf_count": 1,
-    "max_weight": 9.8891,
-    "total_capital": 38.5,
+    "max_weight": 9.9987,
+    "total_capital": 38.9,
     "total_shares": 0.0,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 9.8891,
-        "capital_yi": 38.5,
+        "weight": 9.9987,
+        "capital_yi": 38.9,
         "shares": 0.0
       }
     ]
@@ -4697,17 +4517,17 @@
     "ticker": "2316",
     "name": "楠梓電",
     "etf_count": 1,
-    "max_weight": 3.1596,
-    "total_capital": 12.3,
-    "total_shares": 8424658,
+    "max_weight": 3.5817,
+    "total_capital": 13.9,
+    "total_shares": 9720280,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 3.1596,
-        "capital_yi": 12.3,
-        "shares": 8424658
+        "weight": 3.5817,
+        "capital_yi": 13.9,
+        "shares": 9720280
       }
     ]
   },
@@ -4715,16 +4535,16 @@
     "ticker": "5536",
     "name": "聖暉*",
     "etf_count": 1,
-    "max_weight": 2.9372,
-    "total_capital": 11.4,
+    "max_weight": 2.9436,
+    "total_capital": 11.5,
     "total_shares": 0.0,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 2.9372,
-        "capital_yi": 11.4,
+        "weight": 2.9436,
+        "capital_yi": 11.5,
         "shares": 0.0
       }
     ]
@@ -4733,17 +4553,17 @@
     "ticker": "6672",
     "name": "騰輝電子-KY",
     "etf_count": 1,
-    "max_weight": 2.0288,
-    "total_capital": 7.9,
-    "total_shares": 2354694,
+    "max_weight": 2.0475,
+    "total_capital": 8.0,
+    "total_shares": 2649007,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 2.0288,
-        "capital_yi": 7.9,
-        "shares": 2354694
+        "weight": 2.0475,
+        "capital_yi": 8.0,
+        "shares": 2649007
       }
     ]
   },
@@ -4751,35 +4571,17 @@
     "ticker": "6691",
     "name": "洋基工程",
     "etf_count": 1,
-    "max_weight": 1.5458,
-    "total_capital": 6.0,
-    "total_shares": 1023891,
+    "max_weight": 1.5182,
+    "total_capital": 5.9,
+    "total_shares": 1033275,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.5458,
-        "capital_yi": 6.0,
-        "shares": 1023891
-      }
-    ]
-  },
-  {
-    "ticker": "8016",
-    "name": "矽創",
-    "etf_count": 1,
-    "max_weight": 1.3839,
-    "total_capital": 5.4,
-    "total_shares": 2049336,
-    "etfs": [
-      {
-        "etf_ticker": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "color": "#f87171",
-        "weight": 1.3839,
-        "capital_yi": 5.4,
-        "shares": 2049336
+        "weight": 1.5182,
+        "capital_yi": 5.9,
+        "shares": 1033275
       }
     ]
   },
@@ -4787,35 +4589,35 @@
     "ticker": "7788",
     "name": "松川精密",
     "etf_count": 1,
-    "max_weight": 1.3413,
+    "max_weight": 1.3415,
     "total_capital": 5.2,
-    "total_shares": 2780749,
+    "total_shares": 2946176,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.3413,
+        "weight": 1.3415,
         "capital_yi": 5.2,
-        "shares": 2780749
+        "shares": 2946176
       }
     ]
   },
   {
-    "ticker": "2467",
-    "name": "志聖",
+    "ticker": "8016",
+    "name": "矽創",
     "etf_count": 1,
-    "max_weight": 1.3138,
-    "total_capital": 5.1,
-    "total_shares": 1902985,
+    "max_weight": 1.3342,
+    "total_capital": 5.2,
+    "total_shares": 2003854,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.3138,
-        "capital_yi": 5.1,
-        "shares": 1902985
+        "weight": 1.3342,
+        "capital_yi": 5.2,
+        "shares": 2003854
       }
     ]
   },
@@ -4823,17 +4625,35 @@
     "ticker": "7828",
     "name": "創新服務",
     "etf_count": 1,
-    "max_weight": 1.2661,
-    "total_capital": 4.9,
+    "max_weight": 1.2955,
+    "total_capital": 5.0,
     "total_shares": 0.0,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.2661,
-        "capital_yi": 4.9,
+        "weight": 1.2955,
+        "capital_yi": 5.0,
         "shares": 0.0
+      }
+    ]
+  },
+  {
+    "ticker": "2467",
+    "name": "志聖",
+    "etf_count": 1,
+    "max_weight": 1.284,
+    "total_capital": 5.0,
+    "total_shares": 2044990,
+    "etfs": [
+      {
+        "etf_ticker": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "color": "#f87171",
+        "weight": 1.284,
+        "capital_yi": 5.0,
+        "shares": 2044990
       }
     ]
   },
@@ -4841,17 +4661,17 @@
     "ticker": "6472",
     "name": "保瑞",
     "etf_count": 1,
-    "max_weight": 1.0523,
+    "max_weight": 1.0498,
     "total_capital": 4.1,
-    "total_shares": 1153305,
+    "total_shares": 1102151,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 1.0523,
+        "weight": 1.0498,
         "capital_yi": 4.1,
-        "shares": 1153305
+        "shares": 1102151
       }
     ]
   },
@@ -4859,17 +4679,17 @@
     "ticker": "2441",
     "name": "超豐",
     "etf_count": 1,
-    "max_weight": 0.8116,
-    "total_capital": 3.2,
-    "total_shares": 3478261,
+    "max_weight": 0.7978,
+    "total_capital": 3.1,
+    "total_shares": 3502825,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.8116,
-        "capital_yi": 3.2,
-        "shares": 3478261
+        "weight": 0.7978,
+        "capital_yi": 3.1,
+        "shares": 3502825
       }
     ]
   },
@@ -4877,17 +4697,17 @@
     "ticker": "3028",
     "name": "增你強",
     "etf_count": 1,
-    "max_weight": 0.6938,
+    "max_weight": 0.6925,
     "total_capital": 2.7,
-    "total_shares": 5202312,
+    "total_shares": 5242718,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.6938,
+        "weight": 0.6925,
         "capital_yi": 2.7,
-        "shares": 5202312
+        "shares": 5242718
       }
     ]
   },
@@ -4895,7 +4715,7 @@
     "ticker": "4749",
     "name": "新應材",
     "etf_count": 1,
-    "max_weight": 0.5779,
+    "max_weight": 0.5754,
     "total_capital": 2.2,
     "total_shares": 0.0,
     "etfs": [
@@ -4903,7 +4723,7 @@
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.5779,
+        "weight": 0.5754,
         "capital_yi": 2.2,
         "shares": 0.0
       }
@@ -4913,7 +4733,7 @@
     "ticker": "1785",
     "name": "光洋科",
     "etf_count": 1,
-    "max_weight": 0.5242,
+    "max_weight": 0.5074,
     "total_capital": 2.0,
     "total_shares": 0.0,
     "etfs": [
@@ -4921,7 +4741,7 @@
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.5242,
+        "weight": 0.5074,
         "capital_yi": 2.0,
         "shares": 0.0
       }
@@ -4931,17 +4751,17 @@
     "ticker": "2478",
     "name": "大毅",
     "etf_count": 1,
-    "max_weight": 0.3272,
+    "max_weight": 0.3216,
     "total_capital": 1.3,
-    "total_shares": 1622971,
+    "total_shares": 1706037,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.3272,
+        "weight": 0.3216,
         "capital_yi": 1.3,
-        "shares": 1622971
+        "shares": 1706037
       }
     ]
   },
@@ -4949,17 +4769,17 @@
     "ticker": "7722",
     "name": "LINEPAY",
     "etf_count": 1,
-    "max_weight": 0.0573,
+    "max_weight": 0.0564,
     "total_capital": 0.2,
-    "total_shares": 97087,
+    "total_shares": 100000,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.0573,
+        "weight": 0.0564,
         "capital_yi": 0.2,
-        "shares": 97087
+        "shares": 100000
       }
     ]
   },
@@ -4967,17 +4787,17 @@
     "ticker": "6177",
     "name": "達麗",
     "etf_count": 1,
-    "max_weight": 0.0213,
+    "max_weight": 0.0207,
     "total_capital": 0.1,
-    "total_shares": 241838,
+    "total_shares": 242424,
     "etfs": [
       {
         "etf_ticker": "00982A",
         "etf_name": "主動群益台灣強棒",
         "color": "#f87171",
-        "weight": 0.0213,
+        "weight": 0.0207,
         "capital_yi": 0.1,
-        "shares": 241838
+        "shares": 242424
       }
     ]
   },
@@ -5018,20 +4838,200 @@
     ]
   },
   {
-    "ticker": "202701NYF",
-    "name": "台灣50ETF股票期貨",
+    "ticker": "2027",
+    "name": "大成鋼",
     "etf_count": 1,
-    "max_weight": 0.06,
-    "total_capital": 9.2,
-    "total_shares": 0.0,
+    "max_weight": 0.75,
+    "total_capital": 43.9,
+    "total_shares": 93603412,
     "etfs": [
       {
-        "etf_ticker": "0050",
-        "etf_name": "元大台灣50",
-        "color": "#4a9eff",
-        "weight": 0.06,
-        "capital_yi": 9.2,
-        "shares": 0.0
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.75,
+        "capital_yi": 43.9,
+        "shares": 93603412
+      }
+    ]
+  },
+  {
+    "ticker": "2324",
+    "name": "仁寶",
+    "etf_count": 1,
+    "max_weight": 0.75,
+    "total_capital": 43.9,
+    "total_shares": 169171484,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.75,
+        "capital_yi": 43.9,
+        "shares": 169171484
+      }
+    ]
+  },
+  {
+    "ticker": "3706",
+    "name": "神達",
+    "etf_count": 1,
+    "max_weight": 0.73,
+    "total_capital": 42.7,
+    "total_shares": 58493151,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.73,
+        "capital_yi": 42.7,
+        "shares": 58493151
+      }
+    ]
+  },
+  {
+    "ticker": "1102",
+    "name": "亞泥",
+    "etf_count": 1,
+    "max_weight": 0.7,
+    "total_capital": 41.0,
+    "total_shares": 128728414,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.7,
+        "capital_yi": 41.0,
+        "shares": 128728414
+      }
+    ]
+  },
+  {
+    "ticker": "5269",
+    "name": "祥碩",
+    "etf_count": 1,
+    "max_weight": 0.61,
+    "total_capital": 35.7,
+    "total_shares": 2605839,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.61,
+        "capital_yi": 35.7,
+        "shares": 2605839
+      }
+    ]
+  },
+  {
+    "ticker": "2353",
+    "name": "宏碁",
+    "etf_count": 1,
+    "max_weight": 0.59,
+    "total_capital": 34.5,
+    "total_shares": 120209059,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.59,
+        "capital_yi": 34.5,
+        "shares": 120209059
+      }
+    ]
+  },
+  {
+    "ticker": "3005",
+    "name": "神基",
+    "etf_count": 1,
+    "max_weight": 0.52,
+    "total_capital": 30.4,
+    "total_shares": 24715447,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.52,
+        "capital_yi": 30.4,
+        "shares": 24715447
+      }
+    ]
+  },
+  {
+    "ticker": "3023",
+    "name": "信邦",
+    "etf_count": 1,
+    "max_weight": 0.51,
+    "total_capital": 29.9,
+    "total_shares": 9492063,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.51,
+        "capital_yi": 29.9,
+        "shares": 9492063
+      }
+    ]
+  },
+  {
+    "ticker": "1513",
+    "name": "中興電",
+    "etf_count": 1,
+    "max_weight": 0.46,
+    "total_capital": 26.9,
+    "total_shares": 19352518,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.46,
+        "capital_yi": 26.9,
+        "shares": 19352518
+      }
+    ]
+  },
+  {
+    "ticker": "9904",
+    "name": "寶成",
+    "etf_count": 1,
+    "max_weight": 0.39,
+    "total_capital": 22.8,
+    "total_shares": 95198330,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.39,
+        "capital_yi": 22.8,
+        "shares": 95198330
+      }
+    ]
+  },
+  {
+    "ticker": "2645",
+    "name": "長榮航太",
+    "etf_count": 1,
+    "max_weight": 0.34,
+    "total_capital": 19.9,
+    "total_shares": 11179775,
+    "etfs": [
+      {
+        "etf_ticker": "0056",
+        "etf_name": "元大高股息",
+        "color": "#4adfb8",
+        "weight": 0.34,
+        "capital_yi": 19.9,
+        "shares": 11179775
       }
     ]
   },
@@ -5039,17 +5039,17 @@
     "ticker": "2912",
     "name": "統一超",
     "etf_count": 1,
-    "max_weight": 1.61,
-    "total_capital": 76.8,
-    "total_shares": 38208955,
+    "max_weight": 1.6,
+    "total_capital": 76.3,
+    "total_shares": 38150000,
     "etfs": [
       {
         "etf_ticker": "00878",
         "etf_name": "國泰永續高股息",
         "color": "#a78bfa",
-        "weight": 1.61,
-        "capital_yi": 76.8,
-        "shares": 38208955
+        "weight": 1.6,
+        "capital_yi": 76.3,
+        "shares": 38150000
       }
     ]
   }
